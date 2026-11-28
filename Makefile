@@ -1,4 +1,4 @@
-.PHONY: setup lint format test smoke experiment analyze figures dashboard manuscript check sync
+.PHONY: setup lint format test smoke experiment analyze figures dashboard manuscript check sync overleaf-export
 
 PROFILE ?= standard
 RUN_ID ?=
@@ -35,6 +35,9 @@ dashboard:
 
 manuscript:
 	./scripts/generate_report.sh --manuscript-check
+
+overleaf-export:
+	./scripts/export_overleaf.sh
 
 check:
 	uv run ruff check .

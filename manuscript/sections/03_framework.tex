@@ -1,34 +1,43 @@
-\section{Evidence-Bound Approval Framework}
-% WRITING PROMPT: Describe the artifact you implemented. Point at docs/architecture.md and the mechanism table in the README. Do not argue from unrun experiments.
+% Prompts for the researcher. Comments and TODO lines are not paper prose.
+% The imported outline titled the third subsection "Evidence Dependencies".
+% This file keeps the existing title "Evidence Dependency Manifest".
 
-[Not yet written.]
+\section{Evidence-Bound Approval Framework}
+\label{sec:framework}
 
 \subsection{Conceptual Architecture}
-% Insert figures/architecture/eba_architecture.pdf after you generate it.
-% \begin{figure}
-% \centering
-% \includegraphics[width=\textwidth]{../figures/architecture/eba_architecture.pdf}
-% \caption{Researcher-written caption for the conceptual architecture diagram.}
-% \end{figure}
+% Name the roles: agent, reviewer, approval artifact, evidence manifest, execution gate.
+% A conceptual diagram is figures/architecture/eba_architecture.pdf.
+% The manuscript copy, when you choose to include it, is figures/eba_architecture.pdf
+% inside this directory's parent figures folder.
+\todo{Explain the agent, reviewer, artifact, manifest, and execution gate.}
+\figureplaceholder{eba_architecture}{Evidence-bound approval architecture (conceptual).}
 
 [Not yet written.]
 
 \subsection{Formal Approval Model}
-% WRITING PROMPT: Define the approval tuple from ApprovalArtifact: operation, target, manifest, reviewer, window, signature. Say which fields M0, M1, and M2 ignore.
+% Define the approval as binding an operation, a target, a policy version, an expiry, and a set of evidence fingerprints.
+% The imported equation is proposed notation. Revise it after checking research/experimental_protocol.md.
+\todo{Define the approval artifact and what it binds.}
+
+\begin{equation}
+A = (O, E, P, R, t_a, t_e, \sigma)
+\label{eq:approval-artifact}
+\end{equation}
+\noindent\textit{[TODO: Proposed notation. Revise after protocol review. Do not treat this equation as a result.]}
 
 [Not yet written.]
 
 \subsection{Evidence Dependency Manifest}
-% WRITING PROMPT: List adjust_copay dependencies and the fields treated as irrelevant. Cite assumption A3 and A14.
+% Say which fields the copay correction depends on, and which fields are explicitly irrelevant.
+\todo{State which benefit-record fields the copay correction depends on.}
 
 [Not yet written.]
 
 \subsection{Runtime Validation and Execution}
-% WRITING PROMPT: Explain precheck versus the SQLite conditional recheck. Scenario S7 is the contract. Include the temporal diagram only as a diagram.
-% \begin{figure}
-% \centering
-% \includegraphics[width=\textwidth]{../figures/architecture/temporal_invalidation.pdf}
-% \caption{Researcher-written caption for the temporal diagram.}
-% \end{figure}
+% Describe the check order and the conditional database recheck. Do not describe M2 as if it ignored irrelevant changes.
+% The timeline diagram is figures/architecture/temporal_invalidation.pdf.
+% The introduction placeholder approval_timeline uses that same conceptual drawing.
+\todo{Describe what is rechecked at execution, including the conditional database recheck.}
 
 [Not yet written.]

@@ -30,3 +30,4 @@ manuscript/*.fls
 manuscript/*.fdb_latexmk
 manuscript/*.synctex.gz
 manuscript/*.pdf
+manuscript/.import-staging/

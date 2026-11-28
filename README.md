@@ -113,9 +113,35 @@ Smoke runs are marked `development_only`. Standard and extended runs are marked 
 
 ## Manuscript
 
-`manuscript/llncs.cls` and `manuscript/splncs04.bst` are the unmodified Springer LNCS package, version 2.26 (25 February 2025), obtained from CTAN (`https://ctan.org/pkg/llncs`) under CC BY 4.0. Checksums and the upstream readme are in `manuscript/upstream-llncs/`. Section files contain writing prompts. They are not a drafted paper.
+`manuscript/paper.tex` is the only main document. It inputs `manuscript/sections/00_abstract.tex` through `07_conclusion.tex`. `manuscript/llncs.cls` and `manuscript/splncs04.bst` are the unmodified Springer LNCS package, version 2.26 (25 February 2025), from CTAN (`https://ctan.org/pkg/llncs`) under CC BY 4.0. Checksums and the upstream readme are in `manuscript/upstream-llncs/`. Do not edit the class or the style.
 
-This environment did not have `pdflatex` when the workspace was created, so compilation was not claimed. Install a TeX distribution and run `make manuscript`.
+The author name in `paper.tex` comes from the imported outline. Affiliation, email, and ORCID are unconfirmed and are left blank. Section files contain writing prompts, not a finished paper. Details of the directory, the empty bibliography, and the Overleaf round trip are in `manuscript/README.md`.
+
+### Edit locally
+
+Edit `manuscript/paper.tex` and the section files. Keep citation keys aligned with `manuscript/references.bib`. A `\figureplaceholder` includes `manuscript/figures/<name>.pdf` when that file exists and otherwise draws a box.
+
+### Zotero and Better BibTeX
+
+Install Zotero and Better BibTeX. Export the collection to `manuscript/references.bib` without renaming keys the manuscript already cites. Record each source in `research/literature_review_matrix.csv` and cite it only after `verification_status` is `verified`. The search steps are in `research/literature_search_strategy.md`. Both the existing bibliography and the imported outline had no entries, so the merge added none.
+
+### Figures and tables
+
+`uv run eba conceptual-figures` writes the two conceptual drawings under `figures/architecture/`. Copy them to `manuscript/figures/approval_timeline.pdf` and `manuscript/figures/eba_architecture.pdf` when they should appear in the paper. `uv run eba figures --run-id <run-id>` and `uv run eba report --run-id <run-id>` write experimental charts and LaTeX fragments inside the run directory. Copy a file into `manuscript/figures/` or `manuscript/tables/` only after you have reviewed that run. Development-only smoke charts stay out of the manuscript.
+
+### Compile locally
+
+Install a TeX distribution, then run `make manuscript` or `cd manuscript && latexmk -pdf paper.tex`. `make manuscript` uses `pdflatex` and `bibtex`. If `pdflatex` is absent it exits 2 and does not produce a PDF. An empty `references.bib` makes BibTeX report that there are no citations.
+
+### Overleaf
+
+`make overleaf-export` checks input paths, labels, and citation keys, compiles when `latexmk` or `pdflatex` is installed, and writes `dist/EBA_Overleaf_Project.zip`. The zip is gitignored. Its root contains `main.tex`, which is a copy of `paper.tex`, plus the section files, the LNCS class and style, `references.bib`, and the manuscript figures and tables. Upload that zip. On Overleaf, set the main document to `main.tex` and the compiler to pdfLaTeX.
+
+To bring Overleaf edits back, copy `main.tex` onto `manuscript/paper.tex` and copy `sections/`, `references.bib`, `figures/`, and `tables/` onto the same paths under `manuscript/`. Leave the vendored class and style in place unless you have checked that a replacement is still unmodified LNCS 2.26. Do not commit Overleaf build files.
+
+### GitHub
+
+Commit manuscript changes in this repository. `scripts/sync_git.sh` prints status, commits only when `SYNC_COMMIT=1` and `SYNC_MESSAGE` are set, and pushes only when `SYNC_PUSH=1` and a remote exists. Do not force-push. If `git remote -v` is empty, there is no remote to update. After an Overleaf session, copy the files back, review the diff, and commit. Overleaf does not replace this Git history.
 
 ## Tests
 

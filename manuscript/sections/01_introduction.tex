@@ -1,19 +1,36 @@
-\section{Introduction}
-% WRITING PROMPT: Open with the approval-to-execution delay. Do not put a measured rate in this section.
+% Prompts for the researcher. Comments and TODO lines are not paper prose.
+% Outline prompts merged from imports/EBA_Overleaf_Outline.zip.
 
-[Not yet written.]
+\section{Introduction}
+\label{sec:introduction}
 
 \subsection{Background and Motivation}
-% WRITING PROMPT: Describe Boolean or workflow-state approval using sources you have verified.
+% What happens to a human approval when the evidence it relied on changes before an agent executes?
+% Which approval mechanisms can detect that change, and what do they cost?
+\todo{Describe a benefit-record correction and why approval-time evidence can become stale before execution.}
 
 [Not yet written.]
 
 \subsection{Problem Statement}
-% WRITING PROMPT: State the time-of-check to time-of-use gap for a synthetic benefit-record correction.
+% Separate the business question (is the correction still valid?) from the authorization question (is this execution still covered by the human approval?).
+\todo{State the temporal gap between human approval and agent execution.}
+\figureplaceholder{approval_timeline}{Temporal invalidation of human approval (conceptual).}
 
 [Not yet written.]
 
 \subsection{Research Questions and Contributions}
-% WRITING PROMPT: Restate RQ1--RQ3. List contributions only after the literature matrix and a checked run support them. Confirm the official page limit; the working budget is 8--10 pages.
+% RQ1: invalid executions as evidence volatility increases, comparing M0, M1, M2, and M3.
+% RQ2: unnecessary reapproval when irrelevant evidence changes, comparing M3 with M2.
+% RQ3: validation overhead of M3 on this workload.
+% State the questions. Do not answer them in this section.
+% Contributions to list only after the study is done: the mechanism, the scenario design, and the metric definitions. Do not list a performance claim here.
+\todo{State RQ1--RQ3 and the contribution boundary. Do not state hypotheses as findings.}
+% Operational wording: research/research_questions.md.
+
+\begin{enumerate}
+  \item How does evidence volatility affect invalid executions under conventional, time-bound, version-bound, and dependency-aware approval?
+  \item How does dependency-aware approval compare with version-bound approval on unnecessary reapproval when irrelevant evidence changes?
+  \item What validation overhead does dependency-aware approval add on this workload?
+\end{enumerate}
 
 [Not yet written.]

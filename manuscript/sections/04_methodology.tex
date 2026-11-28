@@ -1,29 +1,81 @@
-\section{Research Methodology}
-% WRITING PROMPT: Name the design-science references you verified. Describe the synthetic dataset and why it is not clinical evidence.
+% Prompts for the researcher. Comments and TODO lines are not paper prose.
+% Hypothesis wording below is the imported outline. Operational definitions are in
+% research/hypotheses.md. H2's "flag and expiry baselines" are M0 and M1.
+% The scenario table is the outline's S1--S8 list.
+% research/experimental_protocol.md also defines S4b, S9, S9b, S10, and S11.
+% Those rows are not added to the typeset table until you confirm the published list.
 
-[Not yet written.]
+\section{Experimental Methodology}
+\label{sec:methodology}
 
 \subsection{Design Science Research Approach}
-% WRITING PROMPT: Separate artifact construction from evaluation. State the evaluation questions RQ1--RQ3.
+% What artifact is being built, and what comparison would show whether the extra checks are doing the work you claim?
+\todo{State the artifact and the comparison that would show whether the extra checks matter.}
 
 [Not yet written.]
 
 \subsection{Healthcare Use Case and Synthetic Dataset}
-% WRITING PROMPT: Document assumptions A1--A6. State that identifiers are synthetic.
+% Describe the synthetic benefit correction. State that records are generated, not taken from a real insurer.
+% Point at the generator and the scenario list. Do not imply a field study.
+\todo{Describe the synthetic benefit correction. State that no real member records are used.}
 
 [Not yet written.]
 
 \subsection{Baseline Approval Mechanisms}
-% WRITING PROMPT: Define M0, M1, and M2, and say that their omitted checks are part of the design rather than implementation defects.
+% Define M0, M1, M2, and M3 by the checks each one performs. Mention ablations as optional, not as primary results.
+\todo{Define M0--M3 by the checks each one performs.}
+
+\begin{table}[htbp]
+\centering
+\caption{Approval mechanisms compared in the experiment.}
+\label{tab:mechanisms}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{7.4cm}@{}}
+\toprule
+Mechanism & Binding checked at execution \\
+\midrule
+M0 conventional & Stored approval flag \\
+M1 time-bound & Flag and expiry \\
+M2 version-bound & Flag, expiry, policy version, and record versions \\
+M3 dependency-aware & Flag, expiry, operation, target, policy version, dependency-field hashes, and a conditional recheck \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 [Not yet written.]
 
 \subsection{Experimental Scenarios and Parameters}
-% WRITING PROMPT: Define evidence volatility as in research/experimental_protocol.md. List S1--S11 and the profile grid. State that mechanisms share seeded workloads.
+% List S1--S8 and the reason each one exists. Name the volatility levels used in the profile you actually ran.
+% The outline's provisional standard grid matches config/standard.yaml:
+% 1000 transactions per volatility level, 10 seeds, levels 0, 5, 10, 20, and 30 percent.
+% Do not describe a profile you did not run.
+\todo{Include material changes that preserve business validity. The provisional standard grid is 1000 transactions per volatility level, 10 seeds, and levels 0, 5, 10, 20, and 30 percent. Confirm the grid against the run you report.}
+\todo{Confirm whether the published scenario table should add protocol scenarios S4b, S9, S9b, S10, and S11. The outline table lists S1--S8 only. This file does not drop those protocol scenarios and does not add them to the table.}
+
+\begin{table}[htbp]
+\centering
+\caption{Outline scenarios S1--S8. Protocol scenarios beyond this list are not in the table.}
+\label{tab:scenarios}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{6.6cm}@{}}
+\toprule
+ID & Situation at execution \\
+\midrule
+S1 & Unchanged valid evidence \\
+S2 & Irrelevant field changes; business rules remain valid \\
+S3 & Relevant field changes; business rules become invalid \\
+S4 & Relevant field changes; business rules remain valid \\
+S5 & Approval expires before execution \\
+S6 & Operation payload changes after approval \\
+S7 & Concurrent update commits before execution \\
+S8 & Reviewer or artifact integrity fails \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 [Not yet written.]
 
 \subsection{Evaluation Metrics}
-% WRITING PROMPT: Copy numerator and denominator language from a run report after you have read it. Explain undefined denominators, paired seeds, and the split between operation counts and wall-clock time.
+% Define invalid execution, valid completion, unnecessary reapproval, conservative reapproval, false rejection, and validation overhead.
+% State that intervals, if shown, are descriptive.
+\todo{Define invalid execution, valid completion, unnecessary reapproval, and validation overhead in the paper's own words.}
 
 [Not yet written.]

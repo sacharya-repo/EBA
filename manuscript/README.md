@@ -1,17 +1,113 @@
-# Manuscript workspace
+# Manuscript
 
-`paper.tex` uses Springer LNCS class version 2.26 (25 February 2025). `llncs.cls` and `splncs04.bst` in this directory are unmodified copies from CTAN: <https://ctan.org/pkg/llncs>. The upstream readme, history, and checksums are in `upstream-llncs/`. License: CC BY 4.0. Do not edit the class.
+Canonical document: `paper.tex`. Section files live in `sections/`. There is no second main file in this directory. Overleaf export copies `paper.tex` to `main.tex` at the root of the zip because Overleaf's default main-file name is `main.tex`.
 
-Keywords are placed inside the `abstract` environment because that is what `llncs` 2.26 documents. They render after the abstract text. Numbered citations use `splncs04`. The class documentation prefers Arabic citation numbers.
+`llncs.cls` and `splncs04.bst` are the unmodified Springer LNCS package, version 2.26 (25 February 2025), from CTAN (`https://ctan.org/pkg/llncs`) under CC BY 4.0. Checksums and the upstream readme are in `upstream-llncs/`. Do not edit the class or the bibliography style. `upstream-llncs/` is provenance for the class. It is not part of the Overleaf archive.
 
-The workspace that created these files did not have `pdflatex`, so compilation was not performed and is not claimed. Install TeX Live or MacTeX and run `make manuscript` from the repository root. A missing engine exits with status 2 and prints this limitation.
+The author name in `paper.tex` is the name supplied by the imported outline. Affiliation, corresponding email, and ORCID are unconfirmed and are not filled in. Acknowledgments and the disclosure of interests still need a human confirmation. Keywords are inside the abstract, which is input after `\maketitle`.
 
-Author, ORCID `0000-0000-0000-0000`, affiliation, email, acknowledgments, and disclosure text are placeholders. Replace them before submission.
+Section files contain writing prompts and unpopulated tables. They are not a drafted paper. `[Not yet written.]` marks prose that still has to be written. Do not paste numbers from a `development_only` run.
 
-Section files contain writing prompts in comments and the marker `[Not yet written.]`. Replace that marker with your prose. `00_abstract.tex` is unused by `paper.tex` because the class requires the abstract before `\maketitle` content is closed; the abstract lives in `paper.tex`.
+## Directory
 
-Copy checked LaTeX tables from `results/raw/<run-id>/tables/` into `tables/` and uncomment the figure includes only after you have looked at the PDF.
+```text
+manuscript/
+  paper.tex                 canonical main document
+  llncs.cls                 LNCS 2.26, unmodified
+  splncs04.bst              numbered LNCS bibliography style
+  references.bib            verified bibliography entries only
+  sections/00_abstract.tex  abstract and keywords
+  sections/01_introduction.tex
+  sections/02_related_work.tex
+  sections/03_framework.tex
+  sections/04_methodology.tex
+  sections/05_results.tex
+  sections/06_discussion.tex
+  sections/07_conclusion.tex
+  figures/                  PDFs the manuscript includes
+  tables/                   reviewed LaTeX table fragments
+  upstream-llncs/           class provenance, not compiled
+```
 
-The working length target is 8–10 pages. Confirm the ICEPCI-2027 limit. The template does not imply that Springer will publish or index the paper.
+## Edit locally
 
-`figures/` in this folder is for manuscript-local copies. Generated experiment figures are under the repository `figures/` directory.
+Edit `paper.tex` and `sections/*.tex`. Keep one `\label` per name. Add a citation only with `\cite{key}` after that key exists in `references.bib`. Table captions go above the table. Figure captions go below the figure, which `\figureplaceholder` already does.
+
+`\figureplaceholder{name}{caption}` includes `figures/name.pdf` when that file exists. Otherwise it draws a box. The box is the correct state for an experimental chart you have not reviewed.
+
+## Zotero and Better BibTeX
+
+1. Install Zotero and the Better BibTeX plugin.
+2. Keep the Better BibTeX citation key stable. That key is the LaTeX key.
+3. Export the collection to `manuscript/references.bib`.
+4. Add a row to `research/literature_review_matrix.csv`. Leave `verification_status` as `unverified` until you have compared the citation with the original publication.
+5. Cite the key only after that row is `verified`.
+6. If a new export repeats a key, keep a single entry. Do not rename a key that the manuscript already cites.
+
+The search steps are in `research/literature_search_strategy.md`. The bibliography currently has no entries. The imported outline had no entries either.
+
+## Figures and tables from the experiment
+
+Conceptual drawings:
+
+```bash
+uv run eba conceptual-figures
+```
+
+That writes `figures/architecture/temporal_invalidation.pdf` and `figures/architecture/eba_architecture.pdf` at the repository root. Copy them to `manuscript/figures/approval_timeline.pdf` and `manuscript/figures/eba_architecture.pdf` when you want the manuscript to show them. `make overleaf-export` copies those architecture PDFs into the zip under the placeholder names if the manuscript copies are absent.
+
+Experimental charts and table fragments are written inside `results/raw/<run-id>/` by:
+
+```bash
+uv run eba figures --run-id <run-id>
+uv run eba report --run-id <run-id>
+```
+
+After you review a run, copy the chart you intend to show onto `manuscript/figures/invalid_execution.pdf` or `manuscript/figures/reapproval.pdf`, and copy a table fragment into `manuscript/tables/`. Write the caption yourself. Smoke runs are marked `development_only` and stay out of this directory.
+
+`manuscript/figures/README.md` and `manuscript/tables/README.md` record that rule.
+
+## Compile locally
+
+From the repository root, after a TeX distribution that provides `pdflatex` is installed:
+
+```bash
+make manuscript
+```
+
+Or, from `manuscript/`:
+
+```bash
+latexmk -pdf paper.tex
+```
+
+`make manuscript` runs `pdflatex` and `bibtex`. It exits with status 2 when `pdflatex` is not installed, and in that case the PDF was not produced. An empty bibliography makes BibTeX report that there are no citations. That warning remains until you add verified entries and cite them.
+
+Build products (`*.aux`, `*.log`, `*.bbl`, `*.pdf` in this directory) are gitignored. PDFs under `manuscript/figures/` are not.
+
+## Overleaf export and import
+
+```bash
+make overleaf-export
+```
+
+The command checks `\input` paths, bibliography setup, citation keys, and duplicate labels. It compiles with `latexmk` or `pdflatex` when one of those is on `PATH`. It then writes `dist/EBA_Overleaf_Project.zip`. The zip is gitignored.
+
+On Overleaf, set the main document to `main.tex` and the compiler to pdfLaTeX.
+
+When you edit on Overleaf, bring the changes back by copying:
+
+- `main.tex` over `manuscript/paper.tex`
+- `sections/*.tex` over `manuscript/sections/`
+- `references.bib` over `manuscript/references.bib`
+- reviewed files in `figures/` and `tables/`
+
+Leave the vendored `llncs.cls` and `splncs04.bst` in place unless you have confirmed a replacement is still unmodified LNCS 2.26. Do not copy Overleaf's `.aux`, `.log`, `.bbl`, or generated PDF into Git.
+
+## GitHub
+
+The manuscript is part of this repository. Commit it with the rest of the study. `scripts/sync_git.sh` prints status. It commits only when `SYNC_COMMIT=1` and `SYNC_MESSAGE` are set, and it pushes only when `SYNC_PUSH=1` and a remote is configured. Do not force-push.
+
+If the Git host has no remote yet, `git remote -v` is empty and a push is not possible until you add the remote you intend to use. This file does not name a remote that was not configured.
+
+After an Overleaf edit, copy the files back as above, review the diff, then commit. Overleaf is not a second Git history for this project.

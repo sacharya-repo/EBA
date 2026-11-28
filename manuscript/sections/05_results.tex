@@ -1,27 +1,60 @@
-\section{Experimental Results}
-% WRITING PROMPT: Cite a run id, profile, and publication_status. Do not use a development_only run as a paper result. Do not state that a hypothesis is confirmed unless you have decided that from the files.
+% Prompts for the researcher. Comments and TODO lines are not paper prose.
+% Paste numbers only from a run you have inspected. Smoke runs are development_only.
+% Do not fill the table from results/raw until the run is reviewed.
+% Generator products, copied in only after review:
+%   volatility_invalid_execution.pdf -> figures/invalid_execution.pdf
+%   reapproval_burden.pdf -> figures/reapproval.pdf
+%   volatility_valid_completion.pdf
+%   change_class_sensitivity.pdf
+%   validation_latency.pdf
+%   tables/invalid_execution_rate.tex and the other generated table fragments
+% Empty placeholders are the correct state until those files are placed under manuscript/figures.
 
-[Not yet written.]
+\section{Results}
+\label{sec:results}
 
 \subsection{Impact of Evidence Volatility}
-% Suggested figure after review: volatility_invalid_execution.pdf
-% Suggested table: tables/invalid_execution_rate.tex copied from a checked run.
+% Report the invalid-execution comparison across volatility for M0, M1, M2, and M3.
+% The figure, once a reviewed run exists, is volatility_invalid_execution.pdf.
+% The table fragment is tables/invalid_execution_rate.tex.
+\todo{Report the invalid-execution comparison only after you have checked the run.}
+\figureplaceholder{invalid_execution}{Invalid executions by evidence volatility. Unpopulated until a reviewed run is copied here.}
+
+\begin{table}[htbp]
+\centering
+\caption{Unpopulated comparison. Replace the dashes only with values from a reviewed run.}
+\label{tab:outcomes}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Metric & M0 & M1 & M2 & M3 \\
+\midrule
+Invalid execution rate & -- & -- & -- & -- \\
+Valid completion rate & -- & -- & -- & -- \\
+Unnecessary reapproval rate & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 [Not yet written.]
 
 \subsection{Safety and Transaction Completion}
-% Suggested figure: volatility_valid_completion.pdf
+% Report valid completion. Say what happens to transactions that are rejected.
+% The figure is volatility_valid_completion.pdf.
+\todo{Report valid completion from the reviewed run, including what happens to rejected transactions.}
 
 [Not yet written.]
 
 \subsection{Human Reapproval Burden}
-% Suggested figures: reapproval_burden.pdf and change_class_sensitivity.pdf
-% Discuss unnecessary and conservative reapproval as different metrics.
+% Report unnecessary reapproval for irrelevant changes and the separate conservative-reapproval count.
+% Figures: reapproval_burden.pdf and change_class_sensitivity.pdf.
+\todo{Report unnecessary reapproval when irrelevant evidence changes.}
+\figureplaceholder{reapproval}{Reapproval burden. Unpopulated until a reviewed run is copied here.}
 
 [Not yet written.]
 
 \subsection{Computational Overhead}
-% Suggested figure: validation_latency.pdf
-% WRITING PROMPT: Report the host from provenance.json beside any wall-clock number. Keep operation counts separate.
+% Report validation operation counts. If you include wall-clock time, say which machine and that it is not a decision checksum.
+% The figure is validation_latency.pdf.
+\todo{Report validation operation counts. Label any wall-clock number as host-specific.}
 
 [Not yet written.]
