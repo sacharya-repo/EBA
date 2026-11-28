@@ -1,0 +1,7 @@
+source: https://ctan.org/pkg/llncs
+mirror: https://mirrors.ctan.org/macros/latex/contrib/llncs.zip
+version: 2.26 (2025-02-25)
+license: CC BY 4.0
+modified: no
+llncs.cls sha256: e9894c92191fcd195eef3120a36d2f75b52030eadcbdc3ce1463179746526e6a
+splncs04.bst sha256: f36c3a17e5304a692706359aafa9de709395a085e579eb47c027095aeaa35174

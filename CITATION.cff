@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this experimental software, cite it using this metadata after replacing the author placeholder."
+title: "Evidence-Bound Human Approval for AI Agents in Health Insurance: experimental software"
+type: software
+authors:
+  - family-names: Placeholder
+    given-names: Author
+    affiliation: Affiliation to be confirmed
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+repository-code: ""
+abstract: >
+  Reproducible simulator for comparing conventional, time-bound, version-bound,
+  and dependency-aware approval of synthetic health-insurance benefit corrections.
+  Replace this record before citing a paper. The software citation is not a
+  publication citation.
+keywords:
+  - human oversight
+  - runtime authorization
+  - synthetic experiment

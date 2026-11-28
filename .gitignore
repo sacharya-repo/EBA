@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.streamlit/
+.env
+dist/
+*.egg-info/
+.DS_Store
+
+# Generated experiment artifacts. Run directories are immutable local outputs.
+results/raw/
+results/processed/
+figures/experiments/
+data/synthetic/*
+!data/synthetic/README.md
+config/local.yaml
+
+# LaTeX build products. The official class and bibliography style are tracked.
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.toc
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.synctex.gz
+manuscript/*.pdf

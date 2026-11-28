@@ -1,0 +1,36 @@
+phases:
+  - id: 1
+    name: Research foundation
+    start: 2026-11-27
+    end: 2026-12-01
+    budget_hours: 3.0
+    goal: Confirm the call for papers, questions, literature gap, and protocol.
+    go_no_go: false
+  - id: 2
+    name: Implementation and evaluation
+    start: 2026-12-02
+    end: 2026-12-05
+    budget_hours: 4.5
+    goal: Review the simulator, run experiments, and decide whether to write.
+    go_no_go: true
+  - id: 3
+    name: Manuscript development
+    start: 2026-12-07
+    end: 2026-12-11
+    budget_hours: 4.5
+    goal: Write the paper from checked sources and checked results.
+    go_no_go: false
+  - id: 4
+    name: Review and submission
+    start: 2026-12-12
+    end: 2026-12-13
+    budget_hours: 3.0
+    goal: Review, verify, format, and submit.
+    go_no_go: false
+contingency:
+  start: 2026-12-14
+  end: 2026-12-15
+internal_deadline: 2026-12-13
+conference_deadline: 2026-12-15
+budget_hours_total: 15.0
+budget_note: Planning constraint, not a guarantee.

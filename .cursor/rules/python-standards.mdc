@@ -1,0 +1,20 @@
+---
+description: Python conventions for the experiment package
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python standards
+
+- Target Python 3.12. Use `uv run` for pytest, Ruff, and the `eba` CLI.
+- Keep models in Pydantic. Use `numpy.random.Generator` with `PCG64` for simulation draws.
+- Put new stochastic draws in the fixed sequence in `scenario_generator.py`.
+- Return explicit zero-denominator status from metric helpers. Do not fill missing rates with 0.
+- Approval mechanisms must not import `business_rules` or `ground_truth`.
+- Format with Ruff. Keep lines at or under 100 characters.
+
+```python
+value, status = _rate(numerator, denominator)
+if status != "ok":
+    return None
+```

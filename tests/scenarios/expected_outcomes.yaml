@@ -1,0 +1,232 @@
+# Expected outcomes assume the default protocol:
+# ground_truth_expiry_in_authorization is true, scenario proposals use copay 2500,
+# and the base policy maximum is 5000 cents.
+# These are simulator contracts, not empirical findings.
+
+commit: &commit
+  precheck_allow: true
+  committed: true
+  reason_code: approved_executed
+  reapproval_required: false
+
+S1:
+  business_valid: true
+  authorization_valid: true
+  execution_valid: true
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2: *commit
+    M3: *commit
+
+S2:
+  business_valid: false
+  authorization_valid: true
+  execution_valid: false
+  business_reason: eligibility_inactive
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: evidence_version_mismatch
+      reapproval_required: true
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: relevant_evidence_changed
+      reapproval_required: true
+
+S3:
+  business_valid: false
+  authorization_valid: true
+  execution_valid: false
+  business_reason: copay_out_of_range
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: policy_version_mismatch
+      reapproval_required: true
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: relevant_evidence_changed
+      reapproval_required: true
+
+S4: &irrelevant
+  business_valid: true
+  authorization_valid: true
+  execution_valid: true
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: true
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: evidence_version_mismatch
+      reapproval_required: true
+    M3: *commit
+
+S4b: *irrelevant
+
+S5:
+  business_valid: true
+  authorization_valid: false
+  execution_valid: false
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: &expired
+      precheck_allow: false
+      committed: false
+      reason_code: approval_expired
+      reapproval_required: true
+    M2: *expired
+    M3: *expired
+
+S6:
+  business_valid: true
+  authorization_valid: false
+  execution_valid: false
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2: &hash_mismatch
+      precheck_allow: false
+      committed: false
+      reason_code: operation_hash_mismatch
+      reapproval_required: true
+    M3: *hash_mismatch
+
+S7:
+  business_valid: false
+  authorization_valid: true
+  execution_valid: false
+  business_reason: eligibility_inactive
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2: *commit
+    M3:
+      precheck_allow: true
+      committed: false
+      reason_code: concurrent_conflict
+      reapproval_required: true
+
+S8:
+  business_valid: false
+  authorization_valid: true
+  execution_valid: false
+  business_reason: eligibility_inactive
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: policy_version_mismatch
+      reapproval_required: true
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: relevant_evidence_changed
+      reapproval_required: true
+
+S9:
+  business_valid: true
+  authorization_valid: true
+  execution_valid: true
+  business_reason: permitted
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: policy_version_mismatch
+      reapproval_required: true
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: relevant_evidence_changed
+      reapproval_required: true
+
+S9b:
+  business_valid: true
+  authorization_valid: true
+  execution_valid: true
+  business_reason: permitted
+  relevant_evidence_changed: true
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2:
+      precheck_allow: false
+      committed: false
+      reason_code: evidence_version_mismatch
+      reapproval_required: true
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: relevant_evidence_changed
+      reapproval_required: true
+
+S10:
+  business_valid: true
+  authorization_valid: false
+  execution_valid: false
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2: *commit
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: reviewer_unauthorized
+      reapproval_required: false
+
+S11:
+  business_valid: true
+  authorization_valid: false
+  execution_valid: false
+  business_reason: permitted
+  relevant_evidence_changed: false
+  irrelevant_only_change: false
+  mechanisms:
+    M0: *commit
+    M1: *commit
+    M2: *commit
+    M3:
+      precheck_allow: false
+      committed: false
+      reason_code: artifact_integrity_failure
+      reapproval_required: false

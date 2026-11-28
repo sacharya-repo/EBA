@@ -1,0 +1,20 @@
+---
+description: LNCS manuscript writing constraints
+globs: "manuscript/**/*.tex"
+alwaysApply: false
+---
+
+# Manuscript guidelines
+
+- Use the vendored `llncs` class. Do not edit `llncs.cls` or `splncs04.bst`.
+- Keep section prose as researcher writing. Prompts stay in LaTeX comments.
+- Put keywords inside the abstract environment, separated with `\and`.
+- Place table captions above tables and figure captions below figures.
+- Cite with numbered `\cite` keys that exist in `references.bib` only after you have checked the source.
+- Replace the author, ORCID, affiliation, acknowledgment, and disclosure placeholders before submission.
+- Confirm the ICEPCI page limit. Do not assume the template implies acceptance or indexing.
+
+```latex
+% WRITING PROMPT: State only results you checked in results/raw.
+[Not yet written.]
+```

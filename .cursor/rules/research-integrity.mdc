@@ -1,0 +1,22 @@
+---
+description: Keep experimental claims, citations, and manuscript prose researcher-authored
+alwaysApply: true
+---
+
+# Research integrity
+
+- Treat hypotheses as untested until the researcher interprets recorded outputs.
+- Write simulator contracts and metric definitions in code comments or research notes. Do not draft paper sections.
+- Do not invent references or set literature verification to verified.
+- Keep identifiers synthetic. Do not add real member, patient, or client data.
+- Do not call a model API from `src/eba_research`.
+- Leave `results/raw/<run-id>/` unchanged after the run finishes.
+- Label smoke and ablation outputs as development results when you mention them.
+
+```python
+# Bad: ground truth treats an evidence mismatch as authorization failure.
+authorization_valid = business_valid and not relevant_evidence_changed
+
+# Good: authorization is reviewer, integrity, operation, target, and expiry.
+authorization_valid = integrity_ok and reviewer_ok and operation_ok and target_ok and expiry_ok
+```

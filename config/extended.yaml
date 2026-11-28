@@ -1,0 +1,51 @@
+profile: extended
+development_only: false
+description: >
+  Larger sensitivity profile. Outputs still require researcher interpretation
+  before any manuscript claim.
+protocol_version: "1.0.0"
+protocol_seed_salt: 20261127
+n_transactions: 5000
+seeds: [3101, 3102, 3103, 3104, 3105, 3106, 3107, 3108, 3109, 3110, 3111, 3112, 3113, 3114, 3115, 3116, 3117, 3118, 3119, 3120]
+volatility_levels: [0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5]
+mechanisms: [M0, M1, M2, M3]
+relevant_change_fraction: 0.5
+transaction_delay_ms: 3600000
+approval_validity_ms: 86400000
+payload_modification_probability: 0.0
+concurrent_update_probability: 0.0
+approval_expired_probability: 0.0
+concurrent_mutation_name: eligibility_inactive
+relevant_mutation_weights:
+  eligibility_inactive: 0.25
+  policy_invalidate: 0.25
+  policy_widen: 0.25
+  eligibility_extend_termination: 0.25
+irrelevant_mutation_weights:
+  member_admin: 0.5
+  benefit_coinsurance: 0.5
+authorized_reviewer_ids:
+  - synthetic-reviewer-001
+  - synthetic-reviewer-002
+default_reviewer_id: synthetic-reviewer-001
+hmac_key: eba-synthetic-experiment-key-not-for-production
+ground_truth_expiry_in_authorization: true
+execution_day: 100
+latency_warmup: 10
+latency_measurements: 40
+enable_ablations: false
+ablation_mechanisms: []
+domain:
+  initial_copay_cents: 2000
+  initial_coinsurance_bps: 2000
+  copay_min_cents: 0
+  copay_max_cents: 5000
+  coinsurance_min_bps: 0
+  coinsurance_max_bps: 5000
+  proposed_copay_min_cents: 500
+  proposed_copay_max_cents: 4500
+  eligibility_effective_day: 0
+  eligibility_termination_day: 365
+  allowed_correction_types:
+    - adjust_copay
+    - adjust_coinsurance

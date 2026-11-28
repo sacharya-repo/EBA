@@ -1,0 +1,169 @@
+tasks:
+  - id: P1-T1
+    phase: 1
+    title: Confirm conference submission requirements
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: []
+    go_no_go: false
+  - id: P1-T2
+    phase: 1
+    title: Finalize research questions
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T1]
+    go_no_go: false
+  - id: P1-T3
+    phase: 1
+    title: Establish a literature-supported research gap
+    estimated_hours: 1.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T2]
+    go_no_go: false
+  - id: P1-T4
+    phase: 1
+    title: Freeze the experimental protocol
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T2]
+    go_no_go: false
+  - id: P2-T1
+    phase: 2
+    title: Review the generated implementation
+    estimated_hours: 1.0
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T4]
+    go_no_go: false
+  - id: P2-T2
+    phase: 2
+    title: Validate scenario assumptions
+    estimated_hours: 0.8
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T1]
+    go_no_go: false
+  - id: P2-T3
+    phase: 2
+    title: Execute experiments
+    estimated_hours: 1.0
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T2]
+    go_no_go: false
+  - id: P2-T4
+    phase: 2
+    title: Inspect results
+    estimated_hours: 0.7
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T3]
+    go_no_go: false
+  - id: P2-T5
+    phase: 2
+    title: Validate reproducibility
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T3]
+    go_no_go: false
+  - id: P2-T6
+    phase: 2
+    title: Go or no-go decision
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T3, P2-T4, P2-T5]
+    go_no_go: true
+  - id: P3-T1
+    phase: 3
+    title: Write methodology
+    estimated_hours: 0.8
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T6]
+    go_no_go: false
+  - id: P3-T2
+    phase: 3
+    title: Write the framework section
+    estimated_hours: 0.7
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T6]
+    go_no_go: false
+  - id: P3-T3
+    phase: 3
+    title: Write related work from verified sources
+    estimated_hours: 1.0
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P1-T3, P2-T6]
+    go_no_go: false
+  - id: P3-T4
+    phase: 3
+    title: Analyze findings and write results
+    estimated_hours: 0.8
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P2-T4, P2-T6]
+    go_no_go: false
+  - id: P3-T5
+    phase: 3
+    title: Write discussion and limitations
+    estimated_hours: 0.7
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T4]
+    go_no_go: false
+  - id: P3-T6
+    phase: 3
+    title: Write introduction, conclusion, and abstract
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T4, P3-T5]
+    go_no_go: false
+  - id: P4-T1
+    phase: 4
+    title: Co-author or peer review
+    estimated_hours: 0.8
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T6]
+    go_no_go: false
+  - id: P4-T2
+    phase: 4
+    title: Verify citations
+    estimated_hours: 0.7
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T3, P3-T6]
+    go_no_go: false
+  - id: P4-T3
+    phase: 4
+    title: Verify experimental claims against run artifacts
+    estimated_hours: 0.6
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T4]
+    go_no_go: false
+  - id: P4-T4
+    phase: 4
+    title: Validate formatting
+    estimated_hours: 0.4
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P3-T6]
+    go_no_go: false
+  - id: P4-T5
+    phase: 4
+    title: Submit the manuscript
+    estimated_hours: 0.5
+    actual_hours: 0.0
+    status: todo
+    depends_on: [P4-T1, P4-T2, P4-T3, P4-T4]
+    go_no_go: false
