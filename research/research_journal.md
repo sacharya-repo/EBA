@@ -21,3 +21,9 @@ Problem-identification notes for valid time, transaction time, date of service, 
 Zotero was read locally. Six publication titles were copied into `claim_evidence_matrix.csv` with verification status `unverified`. No citation keys were stored in Zotero, so none were invented and `manuscript/references.bib` was not filled. Research assertions, supporting evidence, interpretations, candidate gaps, and counterarguments are empty. P1-T3 remains `todo`. P1-T3a is `in_progress`.
 
 No passage was read. Nothing in this entry is a finding about those publications.
+
+### 2026-11-29 — DSRM Activity 2 draft, Activity 3 preparation
+
+Added provisional design notes for solution objectives, a formal problem sketch, approval semantics, an S0 domain and bitemporal query model, a draft scenario catalogue, healthcare assumptions, baselines M0–M4, a ground-truth specification, a protocol draft, metric definitions, unset workload parameters, threats, a figure plan, and unit-test specifications. Decision D009 records that the package is not adopted.
+
+`research/scenarios/master_scenario.md` gained a pointer to those notes. Its scenario text is otherwise unchanged. Protocol 1.0.0, the simulator, the tests, and the manuscript were not changed. No performance target and no experimental result was written. The co-author's literature review was not edited.

@@ -45,6 +45,10 @@ Proposed operation name: `correct_primary_claim`.
 
 The operation names the encounter, the October 10 service date, the original adjudication, and the payer order the reviewer approved. A later implementation would hash that payload the way the current simulator hashes a copay proposal. This document does not add that operation to the code.
 
+## Later design notes
+
+Activity 2 and Activity 3 design drafts live under `research/solution_objectives/` and `research/experimental_design/`. They are provisional and do not change this scenario. The catalogue that refers back here is `scenario_catalogue.csv`. Protocol 1.0.0 is unchanged.
+
 ## Out of scope
 
 - A claims-adjudication engine.

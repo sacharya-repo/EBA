@@ -51,3 +51,11 @@ Status: proposed, implementation blocked until the researcher approves it.
 S0 is a synthetic outpatient knee MRI billed first to an illustrative BlueCross PPO primary, with a recorded $1,200 deductible and no payer payment, then revised so an illustrative Aetna HDHP primary applies from October 1. The research problem is whether a human approval of `correct_primary_claim` still applies when evidence changes before execution. The documents are under `research/scenarios/`.
 
 This decision does not modify protocol 1.0.0, D001–D007, the simulator, the tests, or the manuscript. Proposed S1–S12 reuse labels that already have meanings in the frozen protocol. Those labels must not be written into the protocol or the tests unless a new protocol version is approved. Bitemporal modeling and evidence-bound approval are not claimed as new contributions. The literature matrix has no verified sources. BlueCross and Aetna are illustrative names.
+
+## D009 — Activity 2 and Activity 3 design draft
+
+Status: provisional, pending co-author reconciliation. Not implemented.
+
+The draft under `research/solution_objectives/` and `research/experimental_design/` restates S0 with four times, three ground-truth labels, candidate snapshot-bound, predicate-bound, and bounded-delegation semantics, and comparison arms M0–M4. M4 is a semantic-validation baseline that reuses the synthetic business rule, so its agreement with business validity would be by construction. The draft catalogue uses `draft-S*` identifiers because bare S1–S12 collide with protocol 1.0.0.
+
+D001 is not revised. The draft's proposal to count a bad signature as an integrity failure rather than an authorization failure is blocked until the co-authors accept it. No sample size, volatility grid, or performance threshold is set. Protocol 1.0.0, the simulator, the tests, and the manuscript are unchanged.

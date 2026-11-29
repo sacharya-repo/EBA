@@ -1,0 +1,53 @@
+# Provisional workload description for an S0 profile.
+# Not read by ExperimentConfig. Not protocol 1.0.0.
+# No performance target is stated. Grid sizes are unset on purpose.
+
+status: provisional_pending_coauthor_reconciliation
+protocol_version_implemented: "1.0.0"
+draft_profile_name: s0-unset
+operation: correct_primary_claim
+master_scenario: S0
+
+clocks:
+  business_effective_time: VT
+  system_recorded_time: TT
+  date_of_service: October 10
+  approval_time: t_a
+  execution_time: t_e
+  approval_delay_moves_date_of_service: false
+
+generator:
+  independent_of_mechanism: true
+  must_not_import:
+    - eba_research.approval_mechanisms
+    - eba_research.ground_truth
+  one_seeded_workload_replayed_for_each_mechanism: true
+  at_most_one_evidence_event_between_approval_and_execution: true
+  concurrent_event_is_separate: draft-S7
+  seed_salt: unset
+  n_transactions: unset
+  seeds: unset
+  volatility_levels: unset
+  relevant_change_fraction: unset
+
+# Copied here only so a reader can see the frozen copay grid.
+# These numbers are not an S0 sample-size decision.
+frozen_standard_profile_reference:
+  source: config/standard.yaml
+  n_transactions: 1000
+  seeds: [2101, 2102, 2103, 2104, 2105, 2106, 2107, 2108, 2109, 2110]
+  volatility_levels: [0.0, 0.05, 0.1, 0.2, 0.3]
+  mechanisms: [M0, M1, M2, M3]
+
+draft_mechanisms_if_approved: [M0, M1, M2, M3, M4]
+
+domain_inputs:
+  deductible_cents: 120000
+  payer_payment_cents: 0
+  primary_label_initial: "BlueCross PPO"
+  primary_label_revised: "Aetna HDHP"
+  secondary_label_revised: "BlueCross PPO"
+  labels_are_illustrative: true
+  phi: false
+
+success_thresholds: none

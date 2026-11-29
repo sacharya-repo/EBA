@@ -1,0 +1,7 @@
+objective,implemented_question_if_any,catalogue_ids,mechanisms,metrics,provisional
+O1,RQ1 and RQ2 use a two-label conjunction today,draft-S1 through draft-S12b,M0 M1 M2 M3 M4,invalid_execution_rate unsafe_acceptance_rate,yes
+O2,RQ2,draft-S3 draft-S7 draft-S8 draft-S10,M0 M1 M2 M3 M4,business_invalid_commit_rate invalid_execution_rate,yes
+O3,RQ3,draft-S5 draft-S6 draft-S12a,M0 M1 M2 M3 M4,authorization_invalid_commit_rate false_rejection_rate,yes
+O4,RQ3,draft-S2 draft-S4 draft-S9 draft-S11,M2 M3,unnecessary_reapproval_rate conservative_reapproval_rate false_rejection_rate,yes
+O5,RQ3,all draft episodes,M0 M1 M2 M3 M4,mean_validation_operation_count wall_clock_separate,yes
+O6,reproduction section of protocol 1.0.0,all draft episodes,M0 M1 M2 M3 M4,workload checksum and decision checksum,yes

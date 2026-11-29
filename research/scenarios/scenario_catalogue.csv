@@ -1,0 +1,15 @@
+catalogue_id,prior_proposal_label,collides_with_protocol_1_0_0,situation,business_valid,authorization_applicable,execution_integrity,evidence_change_class
+draft-S0,S0,no,Master case. Not an experimental cell. Retroactive dual coverage for the October 10 MRI.,,,,master
+draft-S1,S1,yes,No evidence change after approval.,valid,applicable,intact,none
+draft-S2,S2,yes,Billing-hold note or mailing address changes. Covering facts do not.,valid,applicable,intact,irrelevant_admin
+draft-S3,S3,yes,A later recording replaces the covering payer order so the approved primary no longer covers October 10.,invalid,applicable,intact,covering_order_replaced
+draft-S4,S4,yes,Covering VT interval changes and still contains October 10. Payer labels unchanged.,valid,applicable,intact,covering_interval_edited
+draft-S5,S5,yes,Approval window elapses. Covering facts unchanged.,valid,not_applicable,intact,expiry
+draft-S6,S6,yes,Payload edited after approval. Synthetic rule still permits the edited payload.,valid,not_applicable,intact,payload
+draft-S7,S7,yes,A second connection supersedes the covering order after validation and before commit.,invalid,applicable,depends_on_visibility,concurrent_retraction
+draft-S8,S8,yes,Covering eligibility for October 10 becomes inactive.,invalid,applicable,intact,eligibility_inactive
+draft-S9,S9,yes,New recording restates the same covering order and the same VT interval.,valid,applicable,intact,restatement
+draft-S10,S10,yes,Covering authorization for the MRI is revoked.,invalid,applicable,intact,authorization_revoked
+draft-S11,S11,yes,New coverage-order row does not contain October 10. Covering row unchanged.,valid,applicable,intact,non_covering
+draft-S12a,S12,yes,Reviewer is not in the authorized set. Facts otherwise unchanged.,valid,not_applicable,intact,unauthorized_reviewer
+draft-S12b,S12,yes,Artifact signature does not check. Facts otherwise unchanged.,valid,applicable,failed,bad_signature
