@@ -23,6 +23,14 @@ tasks:
     status: todo
     depends_on: [P1-T2]
     go_no_go: false
+  - id: P1-T3a
+    phase: 1
+    title: DSRM Activity 1 — temporal and bitemporal problem identification for S0
+    estimated_hours: 1.5
+    actual_hours: 0.0
+    status: in_progress
+    depends_on: []
+    go_no_go: false
   - id: P1-T4
     phase: 1
     title: Freeze the experimental protocol

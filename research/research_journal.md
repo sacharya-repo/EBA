@@ -13,3 +13,11 @@ No problem-identification file existed before this entry. The new working notes 
 Protocol 1.0.0, the simulator, the configuration, the tests, and the manuscript were not changed. Decision D008 records that implementation waits for approval. The proposed scenario labels collide with the frozen S1–S11 labels. The proposed title and questions were not copied into the manuscript.
 
 Nothing in this entry is an experimental result. BlueCross and Aetna are illustrative payer names.
+
+### 2026-11-28 — DSRM Activity 1, temporal concepts
+
+Problem-identification notes for valid time, transaction time, date of service, approval time, and execution time are in `research/problem_identification/`. The S0 proposal files were left as they were. Protocol 1.0.0, the simulator, and the manuscript were not changed.
+
+Zotero was read locally. Six publication titles were copied into `claim_evidence_matrix.csv` with verification status `unverified`. No citation keys were stored in Zotero, so none were invented and `manuscript/references.bib` was not filled. Research assertions, supporting evidence, interpretations, candidate gaps, and counterarguments are empty. P1-T3 remains `todo`. P1-T3a is `in_progress`.
+
+No passage was read. Nothing in this entry is a finding about those publications.
