@@ -33,3 +33,7 @@ Added provisional design notes for solution objectives, a formal problem sketch,
 The ingested co-author file is v1.0. Its claim and problem sheets are still Pending. Version 2.0 was not available to ingest. The fourteen evidence corrections remain open and are classed in `research/coauthor_review/v1.0/correction_classes.md`. C01–C08 and P01–P06 were not closed. Gap v0.3 is a provisional hypothesis only.
 
 Design names for six arms are in `research/experimental_design/mechanism_mapping_register.csv`. Historical M3 results were not renamed. Ground-truth rules keep an invalid signature inside authorization validity and store multiple authorization reasons. Manual S0 fixtures are waiting for independent review. Pilot and candidate sample sizes are written down and the formal size is not frozen. Decision D011. Protocol 1.0.0 was not replaced. No mechanism was implemented. No manuscript conclusion was written.
+
+### 2026-11-30 — Version 2.0 workbook archived
+
+The Downloads file `EBA_Coauthor_Validation v2.0.xlsx` was copied unchanged into `research/coauthor_review/v2.0/`. Its evidence sheet matches v1.0. Its claim and problem sheets are populated and are stored as consolidated synthesis, not as joint approval. C01–C08 and P01–P06 stay open. The fourteen evidence corrections stay open. P05 stays unresolved, so the candidate gap remains a hypothesis. Decision D012. No manuscript conclusion was written.

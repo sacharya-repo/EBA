@@ -81,3 +81,9 @@ Design arms use `boolean_approval`, `time_bound_approval`, `version_bound_approv
 Invalid signatures remain inside authorization validity. Authorization reasons are a set. `evidence_condition_violation` is not an oracle authorization reason. The oracle must not call the candidate evidence-bound predicate or the validation function used by an arm under test. Agreement of semantic validation with the synthetic business rule would be by construction.
 
 S0 intervals are half-open. Timestamps are UTC. `as_of` orders by recorded timestamp, then revision sequence, and returns `ambiguous` when current covering rows remain tied. Namespace `eba-icepci2027-v1` and SHA-256 seed derivation apply to a future S0 profile only. The pilot grid is 100 transactions per volatility level per seed, three seeds, and volatility 0, 0.10, and 0.30. The candidate formal grid is 1,000 by ten seeds at 0, 0.05, 0.10, 0.20, and 0.30. The formal size is not frozen. Manual fixtures are `pending_independent_review`.
+
+## D012 — Version 2.0 workbook ingested
+
+Status: recorded. Not a literature close. Not joint author sign-off.
+
+The file is `/Users/shantanuacharya/Downloads/EBA_Coauthor_Validation v2.0.xlsx`, copied to `research/coauthor_review/v2.0/EBA_Coauthor_Validation_v2.0.xlsx`. SHA-256 `7791377bc4a3932fb7c27834e8d342d77c7786030390389e6ffd5a9535a9e79f`. Size 30111 bytes. Evidence validation, the source register, and the review guide match v1.0. Claim synthesis and Problem review are populated: C01 `Confirmed`, C02–C08 `Partial`, P01–P05 `Partial`, P06 `Pending`. Every required-change cell is populated. None of C01–C08 or P01–P06 is closed. The fourteen evidence corrections stay open. A029 tracks the publication-classification conflict named in the synthesis and is separate from those fourteen. Candidate gap v0.3 stays a provisional hypothesis.

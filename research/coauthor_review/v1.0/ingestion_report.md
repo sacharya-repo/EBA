@@ -2,6 +2,8 @@
 
 Date: 30 November 2026.
 
+Later the same day, version 2.0 was ingested from Downloads into `research/coauthor_review/v2.0/`. This v1.0 report and the v1.0 workbook were left as the record of the file whose claim and problem cells were `Pending`. See `research/coauthor_review/v2.0/ingestion_report.md`.
+
 ## Which file was ingested
 
 Version 2.0 was not found. The only workbook in the ICEPCI-2027 folder, and the only workbook copied into this repository, is version 1.0.
