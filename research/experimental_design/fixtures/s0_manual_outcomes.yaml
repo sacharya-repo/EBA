@@ -1,0 +1,75 @@
+# Manually specified expected labels for the synthetic S0 catalogue.
+# Not produced by approval_mechanisms or by ground_truth.py.
+# Not independently reviewed yet. status is pending_independent_review.
+# Do not copy into tests/scenarios/expected_outcomes.yaml until that review
+# and a new protocol version exist. Protocol 1.0.0 is unchanged.
+status: pending_independent_review
+namespace: eba-icepci2027-v1
+oracle_constraints:
+  - The expected labels were written from the ground-truth rules, not by calling a mechanism.
+  - evidence_condition_violation is a mechanism reason. It does not by itself make authorization_valid false.
+  - An invalid signature is an authorization failure.
+  - authorization_reasons is a set. More than one reason may be true.
+episodes:
+  - id: draft-S1
+    business_valid: true
+    authorization_valid: true
+    execution_integrity: true
+    authorization_reasons: []
+    mechanism_reasons_not_oracle: []
+  - id: draft-S2
+    business_valid: true
+    authorization_valid: true
+    execution_integrity: true
+    authorization_reasons: []
+    mechanism_reasons_not_oracle: []
+    note: Administrative recording. Covering facts unchanged.
+  - id: draft-S3
+    business_valid: false
+    authorization_valid: true
+    execution_integrity: true
+    authorization_reasons: []
+    mechanism_reasons_not_oracle: [evidence_condition_violation]
+    note: Covering payer order replaced. The human act can still name the same payload.
+  - id: draft-S5
+    business_valid: true
+    authorization_valid: false
+    execution_integrity: true
+    authorization_reasons: [approval_expired]
+  - id: draft-S6
+    business_valid: true
+    authorization_valid: false
+    execution_integrity: true
+    authorization_reasons: [operation_mismatch]
+    note: Edited payload remains legal under the synthetic rule and is a different operation.
+  - id: draft-S12a
+    business_valid: true
+    authorization_valid: false
+    execution_integrity: true
+    authorization_reasons: [reviewer_unauthorized]
+    note: Unauthorized reviewer. Signature still checks. This is not an evidence-condition failure.
+  - id: draft-S12b
+    business_valid: true
+    authorization_valid: false
+    execution_integrity: true
+    authorization_reasons: [signature_failure]
+    note: Signature failure stays inside authorization validity.
+  - id: draft-multi-expiry-and-operation
+    business_valid: true
+    authorization_valid: false
+    execution_integrity: true
+    authorization_reasons: [approval_expired, operation_mismatch]
+    note: Illustrates simultaneous authorization reasons. Not a catalogue id.
+  - id: draft-S7
+    business_valid: false
+    authorization_valid: true
+    execution_integrity: true
+    authorization_reasons: []
+    note: Concurrent retraction changes business validity. Artifact integrity stays intact if the signature checks and the commit is single.
+  - id: draft-S9
+    business_valid: true
+    authorization_valid: true
+    execution_integrity: true
+    authorization_reasons: []
+    mechanism_reasons_not_oracle: []
+    note: Restatement. Version identity changes. Covering payloads do not. A version-bound arm may still reject. That rejection is not an authorization failure in the oracle.

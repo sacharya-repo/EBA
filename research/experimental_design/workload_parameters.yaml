@@ -1,10 +1,12 @@
 # Provisional workload description for an S0 profile.
 # Not read by ExperimentConfig. Not protocol 1.0.0.
-# No performance target is stated. Grid sizes are unset on purpose.
+# No performance target is stated. The formal sample size is not frozen.
 
-status: provisional_pending_coauthor_reconciliation
+status: provisional_parameters_not_a_frozen_protocol
 protocol_version_implemented: "1.0.0"
-draft_profile_name: s0-unset
+formal_sample_size_frozen: false
+namespace: eba-icepci2027-v1
+draft_profile_name: s0-pilot-or-formal-unset
 operation: correct_primary_claim
 master_scenario: S0
 
@@ -16,6 +18,14 @@ clocks:
   execution_time: t_e
   approval_delay_moves_date_of_service: false
 
+temporal:
+  interval: half_open
+  timestamps: explicit_utc
+  as_of_order:
+    - recorded_timestamp_utc
+    - authoritative_revision_sequence
+  ambiguous_covering_rows: exclude_from_rate_denominators
+
 generator:
   independent_of_mechanism: true
   must_not_import:
@@ -24,11 +34,31 @@ generator:
   one_seeded_workload_replayed_for_each_mechanism: true
   at_most_one_evidence_event_between_approval_and_execution: true
   concurrent_event_is_separate: draft-S7
-  seed_salt: unset
-  n_transactions: unset
-  seeds: unset
-  volatility_levels: unset
+  numpy_version_locked: "2.5.5"
+  bit_generator: PCG64
+  rng: numpy.random.Generator
+  seed_derivation: >
+    SHA-256 of the UTF-8 string
+    eba-icepci2027-v1|{profile}|{seed}|{volatility_bp}.
+    The first 16 bytes are four big-endian uint32 values and become
+    numpy.random.SeedSequence entropy. This derivation is for a future S0
+    profile. Protocol 1.0.0 still uses SeedSequence([protocol_seed_salt, seed, volatility_bp]).
   relevant_change_fraction: unset
+
+pilot:
+  frozen: false
+  transactions_per_volatility_level_per_seed: 100
+  seeds: 3
+  volatility_levels: [0.0, 0.1, 0.3]
+  seed_ids: unset
+
+candidate_formal:
+  frozen: false
+  transactions_per_volatility_level_per_seed: 1000
+  seeds: 10
+  volatility_levels: [0.0, 0.05, 0.1, 0.2, 0.3]
+  seed_ids: unset
+  hold_until: pilot results and a methodological justification have been reviewed
 
 # Copied here only so a reader can see the frozen copay grid.
 # These numbers are not an S0 sample-size decision.
@@ -39,7 +69,13 @@ frozen_standard_profile_reference:
   volatility_levels: [0.0, 0.05, 0.1, 0.2, 0.3]
   mechanisms: [M0, M1, M2, M3]
 
-draft_mechanisms_if_approved: [M0, M1, M2, M3, M4]
+draft_semantic_ids:
+  - boolean_approval
+  - time_bound_approval
+  - version_bound_approval
+  - semantic_validation
+  - semantic_transaction_auth
+  - evidence_bound_auth
 
 domain_inputs:
   deductible_cents: 120000

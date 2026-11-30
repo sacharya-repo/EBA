@@ -1,0 +1,7 @@
+research_question,objectives,scenarios,mechanisms,metrics,status
+RQ1,O1 O3,draft-S1 draft-S5 draft-S6 draft-S12a,proposed M0 M1 M5; code M0 M1 M3 as predecessor of M5 only,authorization applicability label; authorization_invalid_commit_rate,provisional; code M3 is not proposed M3
+RQ1,O1 O4,draft-S2 draft-S9 draft-S11,proposed M2 versus proposed M5,unnecessary_reapproval_rate,provisional
+RQ2,O2,draft-S3 draft-S7 draft-S8 draft-S10,proposed M0 M1 M2 M3 M4 M5,invalid_execution_rate business_invalid_commit_rate,provisional; proposed M3 and M4 match the business rule by construction
+RQ3,O4 O5,draft-S2 draft-S4 draft-S9 draft-S11,proposed M2 M5,unnecessary_reapproval_rate conservative_reapproval_rate false_rejection_rate,provisional
+RQ3,O6,all draft catalogue rows,proposed M0-M5,mean_validation_operation_count,provisional; no latency budget
+RQ1,O1,draft-S12b,signature check,execution integrity,blocked until the signature split is approved

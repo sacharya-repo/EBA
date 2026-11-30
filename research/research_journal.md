@@ -27,3 +27,9 @@ No passage was read. Nothing in this entry is a finding about those publications
 Added provisional design notes for solution objectives, a formal problem sketch, approval semantics, an S0 domain and bitemporal query model, a draft scenario catalogue, healthcare assumptions, baselines M0–M4, a ground-truth specification, a protocol draft, metric definitions, unset workload parameters, threats, a figure plan, and unit-test specifications. Decision D009 records that the package is not adopted.
 
 `research/scenarios/master_scenario.md` gained a pointer to those notes. Its scenario text is otherwise unchanged. Protocol 1.0.0, the simulator, the tests, and the manuscript were not changed. No performance target and no experimental result was written. The co-author's literature review was not edited.
+
+### 2026-11-30 — Design decisions recorded, literature left open
+
+The ingested co-author file is v1.0. Its claim and problem sheets are still Pending. Version 2.0 was not available to ingest. The fourteen evidence corrections remain open and are classed in `research/coauthor_review/v1.0/correction_classes.md`. C01–C08 and P01–P06 were not closed. Gap v0.3 is a provisional hypothesis only.
+
+Design names for six arms are in `research/experimental_design/mechanism_mapping_register.csv`. Historical M3 results were not renamed. Ground-truth rules keep an invalid signature inside authorization validity and store multiple authorization reasons. Manual S0 fixtures are waiting for independent review. Pilot and candidate sample sizes are written down and the formal size is not frozen. Decision D011. Protocol 1.0.0 was not replaced. No mechanism was implemented. No manuscript conclusion was written.

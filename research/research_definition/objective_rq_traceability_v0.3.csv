@@ -1,0 +1,7 @@
+objective,research_question,metrics,status
+O1,RQ1,three ground-truth labels,provisional
+O2,RQ2,business_invalid_commit_rate invalid_execution_rate,provisional
+O3,RQ1 RQ3,authorization_invalid_commit_rate,provisional
+O4,RQ3,unnecessary_reapproval_rate,provisional
+O5,RQ3,conservative_reapproval_rate,provisional
+O6,RQ3,mean_validation_operation_count wall_clock_separate,provisional

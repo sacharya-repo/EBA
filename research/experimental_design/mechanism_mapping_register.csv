@@ -1,0 +1,7 @@
+register_version,semantic_id,design_role,legacy_code_id,equivalence,historical_result_label,notes
+2026-11-30.1,boolean_approval,Boolean approval,M0,same_check_set,M0,Code checks the approved flag only. Keep M0 in past and future result files for this arm.
+2026-11-30.1,time_bound_approval,Time-bound approval,M1,same_check_set,M1,Code adds the approval window. Keep M1.
+2026-11-30.1,version_bound_approval,Evidence-version-bound approval,M2,same_check_set,M2,Code checks expiry operation hash target policy version and whole-record versions. Keep M2.
+2026-11-30.1,semantic_validation,Semantic transaction validation,,not_implemented,,Not in code. Evaluates the synthetic business rule on the as-of state. Do not store this arm as M3.
+2026-11-30.1,semantic_transaction_auth,Semantic validation plus conventional transaction-specific authorization,,not_implemented,,Not in code. Semantic validation plus operation hash target and approval window. Do not store this arm as M4 in old files.
+2026-11-30.1,evidence_bound_auth,Evidence-bound human authorization,M3,not_equivalent,M3,Nearest code is legacy M3: dependency hashes reviewer signature expiry operation target and conditional recheck. Legacy M3 is not the final proposed EBA mechanism. Do not rename historical M3 rows.

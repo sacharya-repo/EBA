@@ -2,6 +2,8 @@
 
 Status: provisional, pending co-author reconciliation. These names extend the implemented M0–M3 vocabulary. They do not change `approval_mechanisms.py`. No mechanism here is claimed to be new.
 
+Later numbering: `mechanism_migration_v0.3.md` uses a different M3, M4, and M5. This file is kept as the 29 November draft. Do not rename historical results to match either table until a protocol version is approved.
+
 The implemented flags are the comparison the copay study already runs. The S0 draft asks the co-authors whether to keep those flags and add one baseline.
 
 | ID | Candidate role | Checks at execution | Relation to a semantics candidate |

@@ -1,6 +1,8 @@
 # Bitemporal evidence model
 
-Status: provisional, pending co-author reconciliation. This note specifies queries a later generator and ground-truth function would use. It does not implement them. `research/scenarios/bitemporal_evidence.md` remains the earlier proposal and is not replaced. Working names for the clocks are in `research/problem_identification/temporal_concepts.md`. No definition here is attributed to a Zotero item.
+Status: provisional query rules, updated 30 November 2026. Not implemented. Protocol 1.0.0 is unchanged.
+
+Accepted for the S0 design, and not yet code: intervals are half-open; timestamps are UTC; `as_of` orders by recorded timestamp and then by an authoritative revision sequence; two current covering rows that remain tied are `ambiguous` and are not silently ordered. Sample size is not frozen. See `research/experimental_design/workload_parameters.yaml`. `research/scenarios/bitemporal_evidence.md` remains the earlier proposal and is not replaced. Working names for the clocks are in `research/problem_identification/temporal_concepts.md`. No definition here is attributed to a Zotero item.
 
 ## Axes
 
@@ -11,7 +13,7 @@ Status: provisional, pending co-author reconciliation. This note specifies queri
 
 ## Queries
 
-`as_of(t, DOS)` returns the row with `tt_recorded <= t`, not superseded at t, and `vt_from <= DOS <= vt_to`. If several rows match, the draft does not yet choose a tie break. That choice is unresolved and must be reconciled before tests are written.
+`as_of(t, DOS)` returns the row with `tt_recorded <= t < tt_superseded` and `vt_from <= DOS < vt_to`. Timestamps are UTC. Among current matches, order by `tt_recorded` and then by the authoritative revision sequence. If more than one row is still current and covers DOS, return `ambiguous` and do not choose one.
 
 `retroactive_revision(old, new)` appends `new` with a later `tt_recorded` and a VT interval that contains DOS, and sets `old.tt_superseded` to that same TT instant. It does not delete `old`. It does not change DOS.
 

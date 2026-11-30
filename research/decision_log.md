@@ -59,3 +59,25 @@ Status: provisional, pending co-author reconciliation. Not implemented.
 The draft under `research/solution_objectives/` and `research/experimental_design/` restates S0 with four times, three ground-truth labels, candidate snapshot-bound, predicate-bound, and bounded-delegation semantics, and comparison arms M0–M4. M4 is a semantic-validation baseline that reuses the synthetic business rule, so its agreement with business validity would be by construction. The draft catalogue uses `draft-S*` identifiers because bare S1–S12 collide with protocol 1.0.0.
 
 D001 is not revised. The draft's proposal to count a bad signature as an integrity failure rather than an authorization failure is blocked until the co-authors accept it. No sample size, volatility grid, or performance threshold is set. Protocol 1.0.0, the simulator, the tests, and the manuscript are unchanged.
+
+## D010 — Co-author validation v1.0 and design vocabulary v0.3
+
+Status: recorded as received. Not a resolution of the review. Not a protocol freeze.
+
+The workbook is stored unchanged at `research/coauthor_review/v1.0/EBA_Coauthor_Validation_v1.0.xlsx`. Claim verdicts C01–C08 and problem verdicts P01–P06 are `Pending`. Corrective actions are open. Nothing in the review was marked resolved by this entry.
+
+Candidate gap v0.3, questions RQ1–RQ3, and the proposed arms M0–M5 are in `research/research_definition/` and `research/experimental_design/mechanism_migration_v0.3.md`. Code M3 stays the dependency-hash mechanism in existing results. Proposed M3 means semantic transaction validation and is not implemented. Proposed M5 is the evidence-bound human-authorization candidate and is not a rename of code M3. Novelty is not established. The journal is not updated by this entry; that waits for approval to commit the package.
+
+## D011 — Design decisions of 30 November 2026
+
+Status: accepted for documentation and design. Not a protocol freeze. Not a literature close. Not an implementation of the proposed arms.
+
+The ingested workbook is v1.0, SHA-256 `d15919145cd68babea832079bfeb66b14ad4731ba513f7899cd838dedc0a533d`. Version 2.0 was not in the ICEPCI folder and was not ingested. v1.0 claim and problem verdicts stay `Pending`. The fourteen evidence corrections stay open, with separate classes for substantive disagreements, locators, and interpretation qualifications. No publication-classification action was opened from those fourteen rows. Consolidated synthesis is not joint approval.
+
+Candidate gap v0.3 is a provisional hypothesis. Novelty is not established while P05 is unresolved.
+
+Design arms use `boolean_approval`, `time_bound_approval`, `version_bound_approval`, `semantic_validation`, `semantic_transaction_auth`, and `evidence_bound_auth`. Legacy result labels M0–M3 stay. Legacy M3 is not the final evidence-bound mechanism.
+
+Invalid signatures remain inside authorization validity. Authorization reasons are a set. `evidence_condition_violation` is not an oracle authorization reason. The oracle must not call the candidate evidence-bound predicate or the validation function used by an arm under test. Agreement of semantic validation with the synthetic business rule would be by construction.
+
+S0 intervals are half-open. Timestamps are UTC. `as_of` orders by recorded timestamp, then revision sequence, and returns `ambiguous` when current covering rows remain tied. Namespace `eba-icepci2027-v1` and SHA-256 seed derivation apply to a future S0 profile only. The pilot grid is 100 transactions per volatility level per seed, three seeds, and volatility 0, 0.10, and 0.30. The candidate formal grid is 1,000 by ten seeds at 0, 0.05, 0.10, 0.20, and 0.30. The formal size is not frozen. Manual fixtures are `pending_independent_review`.

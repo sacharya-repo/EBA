@@ -29,7 +29,7 @@ A test fails the design if the generator or the temporal query imports `approval
 | A2 | One field of the payload changes and the synthetic rule still permits it. | Authorization applicability is false. Business validity is true. |
 | A3 | t_e is after t_expiry. Facts unchanged. | Authorization applicability is false. Business validity is true. |
 | A4 | Reviewer id is outside the authorized set. | Authorization applicability is false. |
-| A5 | Signature does not check. Reviewer and hash are intact. | Execution integrity is false. Authorization applicability stays true only if the co-authors adopt that split. Until then this assertion is blocked. |
+| A5 | Signature does not check. Reviewer and hash are intact. | `authorization_reasons` contains `signature_failure`. `authorization_valid` is false. Execution integrity stays true if the commit is single. |
 
 ## Concurrency
 
