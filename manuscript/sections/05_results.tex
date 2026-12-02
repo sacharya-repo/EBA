@@ -9,11 +9,28 @@
 %   validation_latency.pdf
 %   tables/invalid_execution_rate.tex and the other generated table fragments
 % Empty placeholders are the correct state until those files are placed under manuscript/figures.
+%
+% OWNER: unassigned. The user assignment leaves Results without a prose owner.
+% Both authors inspect any number before it is typeset. The primary author owns the configuration notes in Methodology.
+% TARGET WORDS: 600--800 after a reviewed run. Until then, do not add prose beyond the existing placeholders.
+% DEPENDS ON: a run id under results/raw/ that is not development_only. This file does not read that directory.
+% OUTSTANDING: no reviewed S0 run exists. Do not copy smoke-test charts. Do not overwrite results/raw.
+% CITE: none in references.bib. A result sentence does not need a literature citation.
+% STATUS: experimental configuration and comparison arms are provisional, so this section cannot report the six-arm study.
 
 \section{Results}
 \label{sec:results}
 
 \subsection{Impact of Evidence Volatility}
+% OWNER: unassigned. Both authors review the numbers.
+% TARGET WORDS: 160--220 after a reviewed run.
+% DEPENDS ON: invalid_execution_rate from a reviewed run. Figure file, when reviewed: figures/invalid_execution.pdf.
+% OUTSTANDING: the figure environment below stays empty while that PDF is absent. The table uses dashes. Do not replace a dash with a hypothetical value.
+% AUTHORING: report the comparison. Do not interpret it here.
+% MAP: candidate RQ2, O2. Historical arms M0--M3 only, until a later protocol says otherwise. Legacy M3 is not evidence_bound_auth.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none. Do not explain a rate with an uncorrected evidence row.
 % Report the invalid-execution comparison across volatility for M0, M1, M2, and M3.
 % The figure, once a reviewed run exists, is volatility_invalid_execution.pdf.
 % The table fragment is tables/invalid_execution_rate.tex.
@@ -38,13 +55,46 @@ Unnecessary reapproval rate & -- & -- & -- & -- \\
 [Not yet written.]
 
 \subsection{Safety and Transaction Completion}
+% OWNER: unassigned. Both authors review the numbers.
+% TARGET WORDS: 140--180 after a reviewed run.
+% DEPENDS ON: valid completion and business-invalid commits from a reviewed run.
+% OUTSTANDING: no chart has been copied. semantic_validation agreement with business validity would be by construction and is not a result to enter here.
+% AUTHORING: the figure and table are empty. Do not describe a rejected transaction that was not in a reviewed run.
+% MAP: candidate RQ2, O2. P03 asks to separate business validity, approval scope, and execution integrity. P03 is Partial and not adopted.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none.
 % Report valid completion. Say what happens to transactions that are rejected.
 % The figure is volatility_valid_completion.pdf.
 \todo{Report valid completion from the reviewed run, including what happens to rejected transactions.}
+\figureplaceholder{valid_completion}{Valid completion by evidence volatility. Unpopulated.}
+
+\begin{table}[htbp]
+\centering
+\caption{Unpopulated safety counts. Dashes are empty cells.}
+\label{tab:safety-empty}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Count & M0 & M1 & M2 & M3 \\
+\midrule
+Business-invalid commits & -- & -- & -- & -- \\
+Authorization-invalid commits & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 [Not yet written.]
 
 \subsection{Human Reapproval Burden}
+% OWNER: unassigned. Both authors review the numbers.
+% TARGET WORDS: 140--180 after a reviewed run.
+% DEPENDS ON: unnecessary_reapproval_rate and conservative_reapproval_rate. A zero denominator stays undefined.
+% OUTSTANDING: figures/reapproval.pdf is not a reviewed chart. Do not add semantic_validation or evidence_bound_auth columns.
+% AUTHORING: the figure stays empty. Do not write a burden comparison from the design notes.
+% MAP: candidate RQ3, O4, O5. P04 is Partial.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: E19 is not a reapproval result.
 % Report unnecessary reapproval for irrelevant changes and the separate conservative-reapproval count.
 % Figures: reapproval_burden.pdf and change_class_sensitivity.pdf.
 \todo{Report unnecessary reapproval when irrelevant evidence changes.}
@@ -53,8 +103,31 @@ Unnecessary reapproval rate & -- & -- & -- & -- \\
 [Not yet written.]
 
 \subsection{Computational Overhead}
+% OWNER: unassigned. Both authors review the numbers.
+% TARGET WORDS: 120--160 after a reviewed run.
+% DEPENDS ON: mean_validation_operation_count. Wall-clock, if ever shown, is host-specific and outside the decision checksum. No latency budget is set.
+% OUTSTANDING: validation_latency.pdf stays out of this directory until a reviewed copy is deliberately added.
+% AUTHORING: the figure and table are empty. Do not enter a millisecond.
+% MAP: candidate RQ3, O6.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none.
 % Report validation operation counts. If you include wall-clock time, say which machine and that it is not a decision checksum.
 % The figure is validation_latency.pdf.
 \todo{Report validation operation counts. Label any wall-clock number as host-specific.}
+\figureplaceholder{validation_overhead}{Validation operation counts. Unpopulated.}
+
+\begin{table}[htbp]
+\centering
+\caption{Unpopulated validation-work counts. Dashes are empty cells.}
+\label{tab:overhead-empty}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Count & M0 & M1 & M2 & M3 \\
+\midrule
+Mean validation operations & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 [Not yet written.]

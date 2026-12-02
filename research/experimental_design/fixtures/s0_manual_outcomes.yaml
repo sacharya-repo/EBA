@@ -1,6 +1,8 @@
 # Manually specified expected labels for the synthetic S0 catalogue.
 # Not produced by approval_mechanisms or by ground_truth.py.
 # Not independently reviewed yet. status is pending_independent_review.
+# Review procedure: research/experimental_design/fixture_validation_checklist.md.
+# D013 does not sign this file.
 # Do not copy into tests/scenarios/expected_outcomes.yaml until that review
 # and a new protocol version exist. Protocol 1.0.0 is unchanged.
 status: pending_independent_review

@@ -1,10 +1,26 @@
 % Prompts for the researcher. Comments and TODO lines are not paper prose.
 % Outline prompts merged from imports/EBA_Overleaf_Outline.zip.
+%
+% OWNER: primary author.
+% TARGET WORDS: 700--900 for the section. Budgets below are planning figures for an unconfirmed 8--10 page paper.
+% DEPENDS ON: research/research_questions.md for the enumerated questions. research/research_definition/research_questions_v0.3.md is a candidate and does not replace them.
+% OUTSTANDING: S0 is not the implemented copay study. Do not retitle this section around S0 until that change is approved. P01 and P03 synthesis verdicts are Partial and are not adopted.
+% CITE: references.bib has no entries. Candidate keys from that file: none.
+% UNVERIFIED: workbook keys are not bibliography entries. Do not \cite them. They are listed under each subsection only so the owner knows which review rows exist.
 
 \section{Introduction}
 \label{sec:introduction}
 
 \subsection{Background and Motivation}
+% OWNER: primary author.
+% TARGET WORDS: 220--280.
+% DEPENDS ON: research/research_brief.md and research/scenarios/problem_identification.md. P01.
+% OUTSTANDING: P01 requires qualification. No source in the workbook establishes prevalence of healthcare agent adoption.
+% AUTHORING: keep the business defect separate from the approval-to-execution question. BlueCross PPO and Aetna HDHP are illustrative labels.
+% MAP: P01. Evidence E14, E15, E16, E18, E19, E21, E22 motivate runtime governance only. Not a finding.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: calboreanuTRACERuntimeGovernance2026, karuppuchamyGovernedAgenticAI2026, kapteinRuntimeGovernanceAI2026, satheeshAgentGuardFrameworkAgnosticRuntime2026.
+% CORRECTIONS OPEN: E15 interpretation qualification; E18 locator; E19 substantive disagreement; E21 locator; E22 locator. A029: E16 is described as a conceptual preprint while the source register says peer-reviewed.
 % What happens to a human approval when the evidence it relied on changes before an agent executes?
 % Which approval mechanisms can detect that change, and what do they cost?
 \todo{Describe a benefit-record correction and why approval-time evidence can become stale before execution.}
@@ -12,6 +28,15 @@
 [Not yet written.]
 
 \subsection{Problem Statement}
+% OWNER: primary author.
+% TARGET WORDS: 180--240.
+% DEPENDS ON: P02 and P03. Four times: business-effective, system-recorded, approval, execution. research/scenarios/bitemporal_evidence_model.md.
+% OUTSTANDING: P02 and P03 are Partial and not adopted. The deductible amount is a scenario input, not a computed liability. The as-of tie rule is specified for S0 and is not implemented in protocol 1.0.0.
+% AUTHORING: separate business validity from authorization applicability. The figure is conceptual. It is not a result.
+% MAP: P02, P03. Claims C02. Evidence E03, E04, E05.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: jensenSemanticsTimevaryingInformation1996, kulkarniTemporalFeaturesSQL2012, thompsonBitemporalFoundationLADM2021.
+% CORRECTIONS OPEN: E03 citation locator; E05 substantive disagreement. E04 has no open evidence action.
 % Separate the business question (is the correction still valid?) from the authorization question (is this execution still covered by the human approval?).
 \todo{State the temporal gap between human approval and agent execution.}
 \figureplaceholder{approval_timeline}{Temporal invalidation of human approval (conceptual).}
@@ -19,6 +44,15 @@
 [Not yet written.]
 
 \subsection{Research Questions and Contributions}
+% OWNER: primary author.
+% TARGET WORDS: 220--280.
+% DEPENDS ON: the enumerated items below, which are the implemented copay questions in research/research_questions.md. Candidate RQ1--RQ3 and O1--O6 in research/research_definition/ are not a replacement.
+% OUTSTANDING: do not list a contribution that includes a performance claim. P06 is Pending. The six-arm comparison is provisional.
+% AUTHORING: state questions. Do not answer them. If v0.3 questions are later approved, replace this list in a reviewed edit. Do not leave both lists as if they were the same study.
+% MAP: implemented questions in the list below. Candidate map, not yet the paper: RQ1 to O1 and O3; RQ2 to O2; RQ3 to O4, O5, and O6.
+% CITE: none in references.bib.
+% UNVERIFIED: no citation is required in this subsection until a claim about prior work is added.
+% CORRECTIONS OPEN: none are safe to treat as settled support for a contribution statement.
 % RQ1: invalid executions as evidence volatility increases, comparing M0, M1, M2, and M3.
 % RQ2: unnecessary reapproval when irrelevant evidence changes, comparing M3 with M2.
 % RQ3: validation overhead of M3 on this workload.

@@ -4,17 +4,41 @@
 % The scenario table is the outline's S1--S8 list.
 % research/experimental_protocol.md also defines S4b, S9, S9b, S10, and S11.
 % Those rows are not added to the typeset table until you confirm the published list.
+%
+% OWNER: primary author.
+% TARGET WORDS: 900--1100 for the section.
+% DEPENDS ON: protocol 1.0.0 for anything described as implemented. workload_parameters.yaml for the unfrozen S0 grids.
+% OUTSTANDING: do not freeze a sample size. Do not describe semantic_validation or evidence_bound_auth as code.
+% CITE: none in references.bib.
 
 \section{Experimental Methodology}
 \label{sec:methodology}
 
 \subsection{Design Science Research Approach}
+% OWNER: primary author.
+% TARGET WORDS: 140--180.
+% DEPENDS ON: research/solution_objectives/objectives.md for the implemented study. solution_objectives_v0.3.md is candidate only.
+% OUTSTANDING: O1--O6 have no performance thresholds. Do not invent one.
+% AUTHORING: name the artifact under test as provisional if it is evidence_bound_auth. The implemented artifact is legacy M3, which is not that mechanism.
+% MAP: O1--O6 to candidate RQ1--RQ3. The enumerated introduction questions remain the implemented questions.
+% CITE: none in references.bib.
+% UNVERIFIED: no method citation is in references.bib.
+% CORRECTIONS OPEN: do not cite E11 or E20 as the justification for a baseline until those corrections are applied.
 % What artifact is being built, and what comparison would show whether the extra checks are doing the work you claim?
 \todo{State the artifact and the comparison that would show whether the extra checks matter.}
 
 [Not yet written.]
 
 \subsection{Healthcare Use Case and Synthetic Dataset}
+% OWNER: primary author.
+% TARGET WORDS: 180--240.
+% DEPENDS ON: the implemented synthetic copay correction. S0 is research/scenarios/master_scenario.md and is not this dataset.
+% OUTSTANDING: P02 is Partial. The $1{,}200 deductible is an input in the S0 notes, not a priced result. No real PHI.
+% AUTHORING: say the records are generated. Do not imply a field study or a payer's production rules. BlueCross PPO and Aetna HDHP stay illustrative labels.
+% MAP: P02. No evidence ID validates the fictional deductible or coordination-of-benefits arithmetic.
+% CITE: none in references.bib.
+% UNVERIFIED: E01--E10 do not independently validate the scenario.
+% CORRECTIONS OPEN: E03, E05, E06, E10 if a temporal justification is added. Do not cite those locators.
 % Describe the synthetic benefit correction. State that records are generated, not taken from a real insurer.
 % Point at the generator and the scenario list. Do not imply a field study.
 \todo{Describe the synthetic benefit correction. State that no real member records are used.}
@@ -22,6 +46,16 @@
 [Not yet written.]
 
 \subsection{Baseline Approval Mechanisms}
+% OWNER: primary author.
+% TARGET WORDS: 220--280, excluding the existing table.
+% DEPENDS ON: the table already in this file, which is the implemented M0--M3 comparison. mechanism_mapping_register.csv version 2026-11-30.1.
+% OUTSTANDING: the six-arm list is provisional. Do not add rows for semantic_validation, semantic_transaction_auth, or evidence_bound_auth until those arms exist in code and a protocol version allows it. Do not rename M3 in the table.
+% AUTHORING: keep the table. Legacy M3 is dependency-aware code. It is not equivalent to evidence_bound_auth. semantic_validation may match business validity by construction if it implements the same synthetic rule. That agreement would not be an empirical discovery.
+% MAP: boolean_approval = M0; time_bound_approval = M1; version_bound_approval = M2; semantic_validation = not implemented; semantic_transaction_auth = not implemented; evidence_bound_auth = not equivalent to M3.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: herlihyApologizingAskingPermission1990, bhargavaConcurrencyControlDatabase1999.
+% CORRECTIONS OPEN: E11, E12, E13, E20.
+% STATUS: provisional for the six-arm comparison and for the final approval mechanism. The table below is the historical comparison and stays.
 % Define M0, M1, M2, and M3 by the checks each one performs. Mention ablations as optional, not as primary results.
 \todo{Define M0--M3 by the checks each one performs.}
 
@@ -44,6 +78,16 @@ M3 dependency-aware & Flag, expiry, operation, target, policy version, dependenc
 [Not yet written.]
 
 \subsection{Experimental Scenarios and Parameters}
+% OWNER: primary author.
+% TARGET WORDS: 220--280, excluding the existing table.
+% DEPENDS ON: the S1--S8 table already in this file. Protocol scenarios S4b, S9, S9b, S10, and S11 stay out of the table until confirmed. config/standard.yaml is the frozen copay grid, reference only.
+% OUTSTANDING: S0 configuration is not frozen. Pilot proposal: 100 transactions per volatility level per seed, three seeds, volatility 0, 0.10, and 0.30. Candidate formal grid: 1{,}000 by ten seeds at 0, 0.05, 0.10, 0.20, and 0.30. Formal sample size is not frozen. Namespace eba-icepci2027-v1 and the SHA-256 seed derivation apply only to a future S0 profile. Protocol 1.0.0 still uses its own salt.
+% AUTHORING: do not typeset the pilot or formal grid as the study that was run. The todo below names the copay profile. Intervals are half-open and timestamps are UTC only in the S0 design notes. Ambiguous as-of results are excluded from denominators in that design and are not implemented.
+% MAP: P06 is Pending, so this configuration is not an approved evaluation. Candidate objectives O2, O4, O5, and O6 need a reviewed workload.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none inside the scenario table. Do not import draft-S identifiers into the table.
+% STATUS: provisional experimental configuration. Protocol 1.0.0 is not replaced.
 % List S1--S8 and the reason each one exists. Name the volatility levels used in the profile you actually ran.
 % The outline's provisional standard grid matches config/standard.yaml:
 % 1000 transactions per volatility level, 10 seeds, levels 0, 5, 10, 20, and 30 percent.
@@ -74,6 +118,15 @@ S8 & Reviewer or artifact integrity fails \\
 [Not yet written.]
 
 \subsection{Evaluation Metrics}
+% OWNER: primary author.
+% TARGET WORDS: 180--240.
+% DEPENDS ON: src/eba_research/metrics.py for implemented metric names. ground_truth_rules_v0.3.md for the three candidate labels, which are not result columns yet.
+% OUTSTANDING: a zero denominator is undefined, not zero. No success threshold is set. Wall-clock time is outside the decision checksum. traceability_matrix_v0.3.csv still says the signature split is blocked; decision D011 keeps an invalid signature inside authorization validity. Do not copy the stale row into the paper.
+% AUTHORING: define the metrics. Do not predict a rate.
+% MAP: O2 invalid execution and business-invalid commits; O3 authorization-invalid commits; O4 unnecessary reapproval; O5 conservative reapproval; O6 validation operation count. RQ2 and RQ3 in v0.3 are candidates.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none. Do not treat E19's replanning sentence as a metric definition.
 % Define invalid execution, valid completion, unnecessary reapproval, conservative reapproval, false rejection, and validation overhead.
 % State that intervals, if shown, are descriptive.
 \todo{Define invalid execution, valid completion, unnecessary reapproval, and validation overhead in the paper's own words.}

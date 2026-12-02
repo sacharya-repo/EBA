@@ -1,11 +1,26 @@
 % Prompts for the researcher. Comments and TODO lines are not paper prose.
 % The imported outline titled the third subsection "Evidence Dependencies".
 % This file keeps the existing title "Evidence Dependency Manifest".
+%
+% OWNER: primary author.
+% TARGET WORDS: 700--900 for the section.
+% DEPENDS ON: research/experimental_design/mechanism_mapping_register.csv and research/experimental_design/ground_truth_rules_v0.3.md.
+% OUTSTANDING: evidence_bound_auth is provisional and is not legacy code M3. semantic_validation and semantic_transaction_auth are not implemented.
+% CITE: none in references.bib. This section should define the artifact. It should not rest on an unverified citation.
 
 \section{Evidence-Bound Approval Framework}
 \label{sec:framework}
 
 \subsection{Conceptual Architecture}
+% OWNER: primary author.
+% TARGET WORDS: 160--220.
+% DEPENDS ON: the conceptual drawing eba_architecture. It is not an experimental result.
+% OUTSTANDING: the drawing was generated for the copay study. Say so if it is shown. Do not redraw it as the final S0 mechanism.
+% AUTHORING: name roles. Do not claim the diagram was evaluated.
+% MAP: O1, once the three labels exist. No evidence ID is a figure source.
+% CITE: none in references.bib.
+% UNVERIFIED: no workbook key belongs in this subsection until the architecture cites a system.
+% CORRECTIONS OPEN: none to apply inside the diagram. Do not import E22's tool-hash check as this architecture.
 % Name the roles: agent, reviewer, approval artifact, evidence manifest, execution gate.
 % A conceptual diagram is figures/architecture/eba_architecture.pdf.
 % The manuscript copy, when you choose to include it, is figures/eba_architecture.pdf
@@ -16,6 +31,16 @@
 [Not yet written.]
 
 \subsection{Formal Approval Model}
+% OWNER: primary author.
+% TARGET WORDS: 200--260.
+% DEPENDS ON: the equation already in this file. research/experimental_protocol.md for the implemented artifact. ground_truth_rules_v0.3.md for the candidate labels.
+% OUTSTANDING: the equation is proposed notation. The final approval mechanism is provisional. Decision D001: evidence-hash equality is not authorization validity.
+% AUTHORING: do not present the equation as a theorem or a result. Invalid signatures remain authorization failures in the 30 November 2026 decision. Do not move them into execution integrity.
+% MAP: O1. Authorization reason codes in ground_truth_rules_v0.3.md are a specification, not an implemented enum. evidence_condition_violation is a mechanism reason, not an oracle authorization failure.
+% CITE: none in references.bib.
+% UNVERIFIED: do not attach a Herlihy or Jensen citation to this equation.
+% CORRECTIONS OPEN: E11 and E20 if a later draft compares this artifact with optimistic validation.
+% STATUS: provisional. Semantic identifier evidence_bound_auth. Legacy result label M3 is not this mechanism.
 % Define the approval as binding an operation, a target, a policy version, an expiry, and a set of evidence fingerprints.
 % The imported equation is proposed notation. Revise it after checking research/experimental_protocol.md.
 \todo{Define the approval artifact and what it binds.}
@@ -29,12 +54,31 @@ A = (O, E, P, R, t_a, t_e, \sigma)
 [Not yet written.]
 
 \subsection{Evidence Dependency Manifest}
+% OWNER: primary author.
+% TARGET WORDS: 140--180.
+% DEPENDS ON: protocol 1.0.0 dependencies for adjust_copay. S0 dependencies are in research/scenarios/evidence_dependencies.md and are not implemented.
+% OUTSTANDING: do not replace the copay dependency list with the S0 list in this manuscript until an S0 protocol exists.
+% AUTHORING: name fields the implemented correction depends on, and fields that are explicitly irrelevant. Do not call that list the final healthcare manifest.
+% MAP: no claim ID establishes the manifest. O4 and O5 use "unchanged covering fact" and "relevant covering fact" only in the candidate S0 design.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: none in the protocol list. Do not cite E06 or E10 while writing a temporal justification.
 % Say which fields the copay correction depends on, and which fields are explicitly irrelevant.
 \todo{State which benefit-record fields the copay correction depends on.}
 
 [Not yet written.]
 
 \subsection{Runtime Validation and Execution}
+% OWNER: primary author.
+% TARGET WORDS: 180--240.
+% DEPENDS ON: approval_mechanisms.py SPECS for what code M0--M3 check. The mapping register for what must not be renamed.
+% OUTSTANDING: legacy M3 rechecks dependency hashes inside the transaction. That behavior is historical. It is not the final evidence_bound_auth predicate.
+% AUTHORING: describe the implemented check order. Label any S0 predicate as not implemented.
+% MAP: comparison identifiers boolean_approval, time_bound_approval, version_bound_approval, semantic_validation, semantic_transaction_auth, evidence_bound_auth. Only the first three match code M0, M1, and M2. The last three are provisional.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: herlihyApologizingAskingPermission1990 if this subsection later contrasts semantic validation with the candidate mechanism.
+% CORRECTIONS OPEN: E11, E20.
+% STATUS: provisional for semantic_validation, semantic_transaction_auth, and evidence_bound_auth.
 % Describe the check order and the conditional database recheck. Do not describe M2 as if it ignored irrelevant changes.
 % The timeline diagram is figures/architecture/temporal_invalidation.pdf.
 % The introduction placeholder approval_timeline uses that same conceptual drawing.

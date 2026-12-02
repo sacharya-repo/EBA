@@ -4,29 +4,86 @@
 % "Human Oversight and Agent Governance" and "Evidence, Provenance, and Context Integrity".
 % Add sources only after they are in references.bib and marked verified in
 % research/literature_review_matrix.csv. The matrix starts empty on purpose.
+%
+% OWNER: co-author.
+% TARGET WORDS: 900--1100 for the section.
+% DEPENDS ON: research/coauthor_review/v2.0/. Evidence rows are independent assessments. Claim synthesis is not joint approval.
+% OUTSTANDING: C01--C08 and P01--P06 are not closed. Fourteen evidence corrections remain open. references.bib is empty.
+% CITE: candidate keys in references.bib: none.
+% UNVERIFIED: every workbook key below is absent from references.bib and from literature_review_matrix.csv. Do not \cite a key that is not in references.bib.
 
-\section{Related Work}
+\section{Background and Related Work}
 \label{sec:related-work}
 
 \subsection{Human Oversight in Autonomous AI Systems}
+% OWNER: co-author.
+% TARGET WORDS: 200--260.
+% DEPENDS ON: C06. Evidence E14, E15, E16.
+% OUTSTANDING: C06 synthesis is Partial and not adopted. E15 is an open interpretation qualification: resource version checks are optional concurrency controls.
+% AUTHORING: do not write that continuing human-approval applicability is already solved. Do not upgrade a workbook key into a citation.
+% MAP: C06. E14, E15, E16. Candidate questions touched only as motivation for RQ1, not as an answer.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: calboreanuTRACERuntimeGovernance2026 (E14), karuppuchamyGovernedAgenticAI2026 (E15), kapteinRuntimeGovernanceAI2026 (E16).
+% CORRECTIONS OPEN: E15. A029 publication classification: E16 is described on the evidence sheet as a conceptual preprint; the source register marks it peer-reviewed.
 % Where is human approval currently recorded for an agent action, and what does that record bind?
 \todo{Review work on human oversight, agent governance, and approval of autonomous actions.}
 
 [Not yet written.]
 
 \subsection{Evidence Provenance and Context Integrity}
+% OWNER: co-author.
+% TARGET WORDS: 160--220.
+% DEPENDS ON: E22 and the dependency-aware claim C08, which is Partial.
+% OUTSTANDING: E22 locator is open. The synthesis says tool-definition hash checks and optional model provenance are prior checks, not a settled EBA result.
+% AUTHORING: describe what the reviewed passage supports only after the locator correction is applied. Do not treat a hash of a tool definition as a hash of a benefit-record field.
+% MAP: C08. E22. Objective O1 is out of scope for this subsection; it is a measurement objective, not prior work.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: calboreanuTRACERuntimeGovernance2026.
+% CORRECTIONS OPEN: E22 citation locator.
 % Which prior systems bind an authorization to the evidence used to justify it?
 \todo{Review provenance, evidence integrity, and context-freshness checks.}
 
 [Not yet written.]
 
 \subsection{Temporal Authorization and TOCTOU}
+% OWNER: co-author.
+% TARGET WORDS: 200--260.
+% DEPENDS ON: C07. Evidence E17, E18, E19.
+% OUTSTANDING: C07 is Partial and not adopted. E19 says skipping a step does not necessarily require replanning.
+% AUTHORING: do not write that these papers specify when a human must reapprove a benefit correction.
+% MAP: C07. E17, E18, E19. P04 is the related problem element and is Partial.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: aliAuthInvariantTester (E17), satheeshAgentGuardFrameworkAgnosticRuntime2026 (E18), karuppuchamyGovernedAgenticAI2026 (E19).
+% CORRECTIONS OPEN: E17 substantive disagreement and citation locator; E18 citation locator; E19 substantive disagreement. A029: E17 is described as an Authorea preprint while the source register says peer-reviewed.
 % How have time-of-check and time-of-use gaps been handled for transactions and permissions?
 \todo{Review temporal authorization and time-of-check to time-of-use gaps.}
 
 [Not yet written.]
 
+\subsection{Bitemporal Records and Historical Applicability}
+% OWNER: co-author.
+% TARGET WORDS: 220--280.
+% DEPENDS ON: C01, C02, C03, C04 and evidence E01--E10. This heading was added so those claims have a subsection. It does not replace the three subsections above.
+% OUTSTANDING: C01 synthesis is Confirmed and still has required changes, including the exact Jensen version. C02, C03, and C04 are Partial. None is adopted. E06 and E10 locators are Contradicted.
+% AUTHORING: do not cite a recorded 2.x locator for E06. Do not cite the recorded E10 locator. Use the reviewer replacement only after the lead author applies it in the bibliography workflow. Land administration is an analogy, not healthcare evidence.
+% MAP: C01 E01 E02; C02 E03 E04 E05; C03 E06 E07 E08; C04 E09 E10. No solution objective is a literature finding.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: jensenSemanticsTimevaryingInformation1996, kulkarniTemporalFeaturesSQL2012, thompsonBitemporalFoundationLADM2021.
+% CORRECTIONS OPEN: E03 citation locator; E05 substantive disagreement; E06 citation locator (Contradicted); E10 citation locator (Contradicted). E01, E02, E04, E07, E08, and E09 have no open evidence action. Confirmed evidence rows do not close the claim verdict.
+
+[Not yet written.]
+
 \subsection{Research Gap}
+% OWNER: co-author. Both authors review the wording before it is treated as agreed.
+% TARGET WORDS: 160--220.
+% DEPENDS ON: research/research_definition/candidate_research_gap_v0.3.md. P05. C05 and C08.
+% OUTSTANDING: P05 is Partial, not closed. The v0.3 gap is a provisional hypothesis. Absence from the selected papers is not proof.
+% AUTHORING: do not write that evidence-bound approval, bitemporal modeling, or dependency checks are new. The synthesis says semantic selective validation is prior work.
+% MAP: P05. C05 E11 E12 E13. C08 E20 E21 E22. Candidate RQ1 is the question this gap would motivate. It is not answered here.
+% CITE: none in references.bib.
+% UNVERIFIED WORKBOOK KEYS, DO NOT CITE: herlihyApologizingAskingPermission1990, bhargavaConcurrencyControlDatabase1999, thompsonBitemporalFoundationLADM2021, karuppuchamyGovernedAgenticAI2026, calboreanuTRACERuntimeGovernance2026.
+% CORRECTIONS OPEN: E11, E12, E13, E20, E21, E22. E12 is both a substantive disagreement and an interpretation qualification. E13 and E20 are substantive and locator corrections.
+% STATUS: provisional. Do not state an established gap.
 % What is missing for a benefit-record correction that was approved on evidence that can change?
 % Do not cite papers that have not been read.
 \todo{State the gap this experiment addresses. Cite only sources checked against the original publication.}

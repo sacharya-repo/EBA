@@ -1,9 +1,24 @@
 % Prompts for the researcher. Comments and TODO lines are not paper prose.
+%
+% OWNER: both authors.
+% TARGET WORDS: 500--700 for the section.
+% DEPENDS ON: only contrasts that the Results section states from a reviewed run.
+% OUTSTANDING: Results are empty. P06 is Pending. Do not interpret a design intention as a finding.
+% CITE: none in references.bib. Add a key only after it is defined there and verified.
 
 \section{Discussion}
 \label{sec:discussion}
 
 \subsection{Interpretation of Findings}
+% OWNER: both authors.
+% TARGET WORDS: 180--240.
+% DEPENDS ON: Results. No result is available.
+% OUTSTANDING: agreement between semantic_validation and the synthetic business rule would be by construction. Do not discuss it as an empirical discovery.
+% AUTHORING: interpret reported contrasts only. A development run is not a finding.
+% MAP: candidate RQ2 and RQ3, after results exist. O2, O4, O5.
+% CITE: none in references.bib.
+% UNVERIFIED: do not explain a result with an unverified workbook key.
+% CORRECTIONS OPEN: E11, E12, E19, E20 if the discussion compares mechanisms with prior validation work.
 % Interpret only the contrasts you reported. A development run is not a finding.
 % Say whether M2's broader reapproval showed up as unnecessary reapproval relative to M3.
 \todo{Interpret only contrasts present in the reviewed results.}
@@ -11,12 +26,30 @@
 [Not yet written.]
 
 \subsection{Implications for Healthcare Enterprise Architecture}
+% OWNER: both authors.
+% TARGET WORDS: 140--200.
+% DEPENDS ON: a reviewed result, then the approval artifact that was actually tested.
+% OUTSTANDING: evidence_bound_auth is provisional and not implemented. Do not tell an insurer to record the candidate manifest.
+% AUTHORING: keep any implication conditional on results that are in the paper. Illustrative payer labels are not those organizations' systems.
+% MAP: O1. P03 is Partial.
+% CITE: none in references.bib.
+% UNVERIFIED: E14--E16 are not architecture requirements.
+% CORRECTIONS OPEN: E15, E22.
 % What would an insurer need to record at approval time for a check like M3? Keep this conditional on the results.
 \todo{State what an insurer would need to record at approval time, conditional on the results.}
 
 [Not yet written.]
 
 \subsection{Limitations and Threats to Validity}
+% OWNER: both authors.
+% TARGET WORDS: 160--220.
+% DEPENDS ON: research/threats_to_validity.md for the implemented study, and research/experimental_design/threats_to_validity.md for the draft. The draft does not replace the implemented note.
+% OUTSTANDING: synthetic rules, one transaction type, one concurrency setup, no human-subject timing, descriptive intervals only. External validity is not established. P02 says the fictional case is not independently validated.
+% AUTHORING: state limits. Do not claim a payer deployment.
+% MAP: P02, P06. No objective removes a threat.
+% CITE: none in references.bib.
+% UNVERIFIED: none.
+% CORRECTIONS OPEN: do not use E05, E06, or E10 to claim the temporal model has been confirmed in healthcare.
 % Synthetic rules, one transaction type, one database concurrency setup, no human-subject timing, descriptive intervals only.
 % Use research/threats_to_validity.md as the checklist. Do not claim external validity you did not test.
 \todo{State synthetic-data limits, the single transaction type, and the concurrency setup. Do not claim external validity that was not tested.}

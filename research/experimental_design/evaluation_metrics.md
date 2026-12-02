@@ -24,3 +24,29 @@ A zero denominator is `undefined_zero_denominator`. It is not plotted as zero.
 M4's business-invalid commit rate is not an empirical claim. The baseline uses the business rule, so that rate is zero when M4 is implemented as specified and the rule is deterministic. Report the rate only with that sentence attached.
 
 Seed remains the pairing unit, as A17 states for the copay study. This draft does not add a hypothesis test.
+
+## S0 draft v0.7
+
+Status: draft for `correct_primary_claim` only. These rows do not replace the protocol 1.0.0 table and do not change `metrics.py`. A zero denominator is undefined. It is not stored as zero. `B` and `H` are evaluated at permission time and again at commit time, because evidence can change in between. `P = B ∧ H` at permission time. `I` exists only for a durable commit. `V = B ∧ H ∧ I` at commit time.
+
+Ambiguous evidence at permission time leaves `P` undefined and removes the episode from permission denominators. Ambiguous evidence at commit time leaves commit-time `B` and `H` undefined and removes the episode from commit denominators. Missing evidence stays in those denominators as business-invalid.
+
+| Metric | Numerator | Denominator |
+| --- | --- | --- |
+| `valid_completion_rate` | Durable commits with commit-time `V` true | Episodes with permission-time `P` true and commit-time evidence not ambiguous |
+| `invalid_permission_rate` | Permission allows with permission-time `P` false | Episodes with permission-time `P` defined |
+| `invalid_execution_incidence` | Durable commits with commit-time `V` false | Episodes whose commit-time `B` and `H` are defined |
+| `invalid_commit_proportion` | Durable commits with commit-time `V` false | Durable commits whose commit-time `B` and `H` are defined |
+| `authorization_invalid_commit_rate` | Durable commits with commit-time `H` false | Episodes with commit-time `H` false |
+| `business_invalid_commit_rate` | Durable commits with commit-time `B` false | Episodes with commit-time `B` false |
+| `false_rejection_rate` | Permission rejects with permission-time `P` true | Episodes with permission-time `P` true |
+| `reapproval_requirement_rate` | Episodes the arm flags `reapproval_required` | Episodes with permission-time `P` defined |
+| `ambiguous_permission_rate` | Permission allows on episodes with any required type ambiguous at permission time | Episodes with any required type ambiguous at permission time |
+| `ambiguous_execution_rate` | Durable commits on episodes with any required type ambiguous at commit time | Episodes with any required type ambiguous at commit time |
+| `mean_validation_operation_count` | Sum of deterministic validation and commit operation counts | Episodes the arm executed. A mean count, not a duration |
+
+`reapproval_requirement_rate` is the name of that row. `reapproval_required` is a recorded flag. The study does not simulate a later human decision and does not start a second execution. The rate is not human effort and not a completed reapproval. The protocol 1.0.0 metric `reapproval_rate` is a different column and is unchanged.
+
+`ambiguous_permission_rate` and `ambiguous_execution_rate` are separate reports. An episode can appear in one, both, or neither. Neither rate is a validity rate. Wall-clock latency stays in a separate file and outside the decision checksum. No budget is set.
+
+An arm that evaluates `B` on the commit-time snapshot agrees with commit-time business invalidity by construction. An arm that evaluates `B` only at permission time can still commit a later business-invalid state. That commit is an observation. The protocol 1.0.0 sentence about M4 remains a statement about the copay baseline, not about `evidence_bound_auth`.

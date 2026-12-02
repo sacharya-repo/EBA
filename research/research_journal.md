@@ -37,3 +37,7 @@ Design names for six arms are in `research/experimental_design/mechanism_mapping
 ### 2026-11-30 — Version 2.0 workbook archived
 
 The Downloads file `EBA_Coauthor_Validation v2.0.xlsx` was copied unchanged into `research/coauthor_review/v2.0/`. Its evidence sheet matches v1.0. Its claim and problem sheets are populated and are stored as consolidated synthesis, not as joint approval. C01–C08 and P01–P06 stay open. The fourteen evidence corrections stay open. P05 stays unresolved, so the candidate gap remains a hypothesis. Decision D012. No manuscript conclusion was written.
+
+### 2026-12-01 — Primary author approved the four v0.7 decisions
+
+The primary author approved D-P07-1 through D-P07-4. The matched ablation measures manifest binding together with its commit-time enforcement. Shared transaction boundaries and reviewer-condition checks stay matched. The reapproval metric is a requirement rate, not a simulated review. Ambiguity is timed. The readiness pilot and the statistical pilot stay separate, and the formal workload stays unfrozen. Decision D013. That approval is not co-author approval, not a protocol freeze, and not permission to implement. The manuscript was not edited.

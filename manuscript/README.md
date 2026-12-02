@@ -8,6 +8,21 @@ The author name in `paper.tex` is the name supplied by the imported outline. Aff
 
 Section files contain writing prompts and unpopulated tables. They are not a drafted paper. `[Not yet written.]` marks prose that still has to be written. Do not paste numbers from a `development_only` run.
 
+Section comments name the owner, a planning word budget, research dependencies, and open decisions. Those comments are not paper prose. `references.bib` still has no entries, so no subsection has a candidate citation key. Workbook keys named in the comments are unverified and must not be passed to `\cite`.
+
+| Section file | Heading | Owner |
+| --- | --- | --- |
+| `sections/00_abstract.tex` | Abstract | Both authors |
+| `sections/01_introduction.tex` | Introduction | Primary author |
+| `sections/02_related_work.tex` | Background and Related Work | Co-author |
+| `sections/03_framework.tex` | Evidence-Bound Approval Framework | Primary author |
+| `sections/04_methodology.tex` | Experimental Methodology | Primary author |
+| `sections/05_results.tex` | Results | Unassigned. Both authors review any number |
+| `sections/06_discussion.tex` | Discussion | Both authors |
+| `sections/07_conclusion.tex` | Conclusion | Both authors |
+
+The research gap, `evidence_bound_auth`, the six-arm comparison, and the S0 sample size are marked provisional in those comments. Protocol 1.0.0 is unchanged. Result figures and tables that do not yet have a reviewed file use empty cells.
+
 ## Directory
 
 ```text

@@ -87,3 +87,17 @@ S0 intervals are half-open. Timestamps are UTC. `as_of` orders by recorded times
 Status: recorded. Not a literature close. Not joint author sign-off.
 
 The file is `/Users/shantanuacharya/Downloads/EBA_Coauthor_Validation v2.0.xlsx`, copied to `research/coauthor_review/v2.0/EBA_Coauthor_Validation_v2.0.xlsx`. SHA-256 `7791377bc4a3932fb7c27834e8d342d77c7786030390389e6ffd5a9535a9e79f`. Size 30111 bytes. Evidence validation, the source register, and the review guide match v1.0. Claim synthesis and Problem review are populated: C01 `Confirmed`, C02–C08 `Partial`, P01–P05 `Partial`, P06 `Pending`. Every required-change cell is populated. None of C01–C08 or P01–P06 is closed. The fourteen evidence corrections stay open. A029 tracks the publication-classification conflict named in the synthesis and is separate from those fourteen. Candidate gap v0.3 stays a provisional hypothesis.
+
+## D013 — Primary-author decisions on S0 protocol draft v0.7
+
+Status: approved by the primary author on 1 December 2026. Not co-author approval. Not a protocol freeze. Not authorization to implement.
+
+D-P07-1. `evidence_bound_no_manifest` stays an ablation. It is not an eighth primary mechanism. The contrast measures the combined effect of manifest-based evidence binding and the commit-time enforcement of that binding. Transaction boundaries, reviewer-condition validation, and the other applicable concurrency controls stay equivalent across the matched pair. The contrast does not establish superiority over a fully hardened conventional conditional authorization mechanism. `conditional_authorization` is not weakened.
+
+D-P07-2. `reapproval_required` is recorded. No subsequent human decision is simulated. The experimental metric is the reapproval requirement rate. It is not a measure of human effort or of a completed reapproval.
+
+D-P07-3. Ambiguity is classified separately at permission time and at commit time, with separate denominators. Permissions that involve ambiguous evidence and durable commits that involve ambiguous evidence are reported separately. Neither report enters the validity rates.
+
+D-P07-4. The deterministic functional readiness pilot and the statistical pilot stay separate. The statistical pilot configuration is 100 episodes per volatility level per seed, three seeds, and volatility 0.00, 0.10, and 0.30, on the seven primary mechanisms, with the matched ablation evaluated separately. The formal experimental workload remains unfrozen pending pilot review.
+
+D001 is unchanged. Protocol 1.0.0, the copay implementation, the frozen tests, and `results/raw/` are unchanged.

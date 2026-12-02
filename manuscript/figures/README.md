@@ -8,8 +8,10 @@ This directory is what the manuscript and the Overleaf export include.
 | --- | --- |
 | `approval_timeline.pdf` | Conceptual drawing. The generator writes `figures/architecture/temporal_invalidation.pdf`. |
 | `eba_architecture.pdf` | Conceptual drawing. The generator writes `figures/architecture/eba_architecture.pdf`. |
-| `invalid_execution.pdf` | Reviewed experimental chart. The generator writes `volatility_invalid_execution.pdf` inside the run directory. |
-| `reapproval.pdf` | Reviewed experimental chart. The generator writes `reapproval_burden.pdf` inside the run directory. |
+| `invalid_execution.pdf` | Reviewed experimental chart. The generator writes `volatility_invalid_execution.pdf` inside the run directory. Absent on purpose. |
+| `reapproval.pdf` | Reviewed experimental chart. The generator writes `reapproval_burden.pdf` inside the run directory. Absent on purpose. |
+| `valid_completion.pdf` | Empty result placeholder. Do not add a chart before review. |
+| `validation_overhead.pdf` | Empty result placeholder. Do not add a latency chart before review. |
 
 Other generator products (`volatility_valid_completion.pdf`, `change_class_sensitivity.pdf`, `validation_latency.pdf`) stay out of this directory until you decide to add a figure and a caption.
 

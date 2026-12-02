@@ -1,0 +1,31 @@
+source_id,worksheet,workbook_review_depth,independent_check,recorded_finding,s0_overlap,novelty_effect
+U01,Q1; Evidence,ACM journal; §4.2 definitions 4–7,not_reopened,Ongoing authorization can stop a right when attributes change; timing left open,P at permission and V at commit are an application of that predicate shape,established_prior_mechanism
+U02,Q1; Evidence,ACM journal; abstract and core model,not_reopened,State sequences with authorization obligations and conditions,Specifies which date-of-service facts are visible; does not add a usage-control logic,established_prior_mechanism
+U03,Q1; Evidence,abstract only,not_reopened,Process-language UCON in a Grid setting,Distributed precedent only; full text not assessed in the workbook,spreadsheet_only_incomplete
+C01,Q2; Evidence,NIST SP 800-207 §§2.1 and 3,not_reopened,Dynamic attributes and a separate policy engine,Hold access privileges fixed while evidence drifts,narrows_general_gap
+C02,Q2; Evidence,OpenID CAEP 1.0 §3,not_reopened,Signals for session revocation and changed token claims,A signal is not a date-of-service projection,narrows_general_gap
+C03,Q2; Evidence,XACML 3.0 §§2–3 and Appendix B.7,not_reopened,Attribute decisions obligations and indeterminate,Ambiguous evidence is a separate report; a policy engine can encode the same predicates,narrows_general_gap
+C04,Q2; Evidence,USENIX ATC §2.2 pp. 35–36,not_reopened,Causal freshness token for access checks,Known-as-of checks; independent feeds may lack one causal history,narrows_general_gap
+T01,Q3; Evidence,OWASP cheat sheet §§2.1 2.6 2.8–2.10,not_reopened,Show significant details and verify at a final gate,Payload and expiry checks stay; external evidence can change an identical payload,established_prior_mechanism
+T02,Q3; Evidence,RFC 9396 §2,not_reopened,Structured authorization details,Action binding is an ingredient; provenance is separate,established_prior_mechanism
+T03,Q3; Evidence,W3C CRD 16 July 2025 introduction and §9,not_reopened,Signed check of displayed payment details,Record integrity is distinct from later external facts,established_prior_mechanism
+T04,Q3; Evidence,AP2 docs; mandate verification,not_reopened,Constraints and closed mandates,Deferred constraints exist; bitemporal payer order is not defined there,narrows_general_gap
+T05,Q3; Evidence,RFC 9110 §13.1.1,not_reopened,If-Match preconditions a write,Shared transaction boundary; external feeds are not fenced,established_prior_mechanism
+T06,Q3; Evidence,EU 2018/389 Article 5,not_reopened,Amount or payee change invalidates the code,Material field changes have payment precedent; no U.S. claims rule,narrows_general_gap
+A01,Q4; Evidence,LangChain docs; decision types,not_reopened,Pause then approve edit or reject,Boolean and resume behavior; no payer refresh on resume,established_prior_mechanism
+A02,Q4; Evidence,arXiv v1; §§II-A IV-D VI–VIII,arxiv_html_2611.19237,Scoped decision with conditions; Agno T1 executes four approved transfers after the reserve fails,External condition versus consent; no COB protocol in the opened sections,narrows_general_gap
+A03,Q4; Evidence,arXiv v1; §3.1 and Appendices B–C,arxiv_html_2610.00037,Four-condition commit check and canonical reuse; synthetic credentials; PR translation and suggestions,Partial clause coverage; path ledger canonicalizer and derived reuse record are absent,narrows_general_gap
+A04,Q4; Evidence,arXiv v1; abstract §§VII–VIII,not_reopened,Pending calls checked against inherited authority,Business-evidence drift with arguments held fixed,narrows_general_gap
+A05,Q4; Evidence,abstract and outline,not_reopened,Residual authority outside the original context,Same-transaction late evidence is a different evaluation,spreadsheet_only_incomplete
+A06,Q4; Evidence,abstract only,not_reopened,Approval bound to downstream effects,Dispatch receipt is not an S0 endpoint,spreadsheet_only_incomplete
+A07,Q4; Evidence,arXiv v1; abstract and §IX,not_reopened,Approval–execution binding failures in coding harnesses,Outcome labels need a separate audit; coding results are not claims prevalence,narrows_general_gap
+A08,Q4; Evidence,arXiv abstract and version record,not_reopened,Policies on action paths,Path checks are complementary; peer-review flag still conflicts with E16,spreadsheet_only_incomplete
+A09,Q4; Evidence,OpenAI Agents SDK docs,not_reopened,Serialized resume and version markers,Code version is not evidence currency,established_prior_mechanism
+A10,Q4; Evidence,GitHub Actions docs,not_reopened,Required reviewer plus external protection rules,Human gate and external gate can be compared,narrows_general_gap
+H01,Evidence,22 Feb 1996 manuscript §3 and Fig. 2,not_reopened,Valid time transaction time and retroactive relations,S0 as_of model; not an approval-reuse paper,established_prior_mechanism
+H02,Evidence,FHIR R4 Coverage.period and order,not_reopened,Coverage period and relative order,Fixture fields; authority is not decided,not_a_novelty_threat
+H03,Evidence,FHIR R4 Claim.insurance,not_reopened,Insurance sequence and focal coverage,A payload can disagree with later evidence,not_a_novelty_threat
+H04,Evidence,CMS HETS overview,not_reopened,Medicare eligibility inquiry,Inquiry is not claim submission or commercial COB,not_a_novelty_threat
+H05,Evidence,NAIC Model Regulation 120 §§3 6 7,not_reopened,Model order-of-benefit rules,Fixture assumption only; not proof of plan terms,not_a_novelty_threat
+H06,Evidence,HHS ASPE long-term-care claims study,not_reopened,COB among audited disagreement reasons,Motivation for disagreement coding; different product,not_a_novelty_threat
+H07,Evidence,Herlihy 1990 §§4.4 and 5.1–5.2,not_reopened,Semantic validation can preserve a transaction when its condition remains true,semantic_validation is the comparator; serializability is not the human label,established_prior_mechanism
