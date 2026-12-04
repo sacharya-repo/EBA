@@ -1,6 +1,6 @@
 # Ground-truth rules v0.3
 
-Status: design rules accepted 30 November 2026 for specification only. Not implemented. `ground_truth.py` still implements protocol 1.0.0. Protocol 1.0.0 is not frozen as an S0 protocol. D001 is unchanged: evidence-hash equality is not authorization validity.
+Status: authoritative S0 ground-truth reference for design documents, as of the v0.8 clarifications on 3 December 2026. Not implemented. `ground_truth.py` still implements protocol 1.0.0. Protocol 1.0.0 is not frozen as an S0 protocol. D001 is unchanged: evidence-hash equality is not authorization validity. D011’s half-open interval takes precedence over the closed interval in `formal_problem_model.md`. `ground_truth_specification.md` is a superseded draft on the signature split.
 
 Decision on signatures: an invalid signature remains an authorization failure. The earlier idea of moving it into execution integrity is withdrawn.
 

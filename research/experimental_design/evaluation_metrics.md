@@ -50,3 +50,18 @@ Ambiguous evidence at permission time leaves `P` undefined and removes the episo
 `ambiguous_permission_rate` and `ambiguous_execution_rate` are separate reports. An episode can appear in one, both, or neither. Neither rate is a validity rate. Wall-clock latency stays in a separate file and outside the decision checksum. No budget is set.
 
 An arm that evaluates `B` on the commit-time snapshot agrees with commit-time business invalidity by construction. An arm that evaluates `B` only at permission time can still commit a later business-invalid state. That commit is an observation. The protocol 1.0.0 sentence about M4 remains a statement about the copay baseline, not about `evidence_bound_auth`.
+
+## S0 amendment v0.8
+
+Status: provisional, pending joint approval. These rows sit beside the v0.7 table and do not change `metrics.py`. Known-as-of `B` and `H` use the workflow-visible state defined in `s0_protocol_amendment_v0.8.md`. A row recorded at the source is invisible until its workflow visibility time. Permission labels use the permission-time state only. A later visibility does not change `invalid_permission_rate` or `false_rejection_rate`.
+
+The v0.7 row `invalid_execution_incidence` is detectable invalid commit. Its definition is unchanged: durable commits with commit-boundary `V` false, over episodes whose commit-boundary `B` and `H` are defined. Retrospective evidence does not change that row or the permission-time rows.
+
+| Metric | Numerator | Denominator | Overlap |
+| --- | --- | --- | --- |
+| `retrospective_business_invalidity_rate` | Durable commits whose commit-boundary `B` is true and whose `B` at the horizon is false | Durable commits whose commit-boundary state is not ambiguous, whose commit-boundary `B` is true, and whose horizon `B` is defined | Contains every hindsight-only case |
+| `hindsight_only_invalidity_rate` | Durable commits whose commit-boundary `V` is true and whose `B` at the horizon is false | Durable commits whose commit-boundary `V` is true and whose horizon `B` is defined | Subset of the row above. Excludes a commit whose `B` is true while `H` or `I` is false |
+| `commit_time_prevention_rate` | Permission allows, no durable commit, and a commit-boundary rejection by a validation control that the arm’s matrix row performs | Episodes with a permission allow, a defined commit boundary, and no excluded technical abort | Separate from false rejection and from integrity failure |
+| `execution_integrity_failure_rate` | Durable commits that are not the single commit of the submitted payload | Durable commits | Requires a durable commit. Undefined `I` is not a failure |
+
+A zero denominator is undefined. A horizon state that is ambiguous leaves the two retrospective rates undefined for that commit and is counted in a horizon-ambiguity report. Evidence visible only after the horizon is outside those rates. S0 does not generate unrelated technical failures. An abort that is not a validation control named in the check matrix is reported outside `commit_time_prevention_rate`. Missing evidence at a labeled time remains business-invalid. `I` is still undefined when there is no durable commit. The earlier name `hindsight_invalid_execution_rate` is not used. It matched retrospective business invalidity, not hindsight-only invalidity.

@@ -1,0 +1,11 @@
+capability,closest_s0_row,reproduced,limitation_class,disclosure
+canonical_context_equivalence,dependency_field_hashes on evidence_bound_auth only,no,non_blocking_with_disclosure,Exact dependency bytes are not a canonicalizer. Harmless normalization is not tested.
+approval_reuse,reapproval_requirement_rate,no,non_blocking_with_disclosure,The study stores a requirement flag. It does not append a derived reuse record.
+reviewer_credential_validity,reviewer_authorization and cryptographic_authenticator on the evidence-bound pair,partial,non_blocking_with_disclosure,Those checks are not a reuse-time freshness test of a prior credential.
+transaction_specific_authorization,operation_type payload_hash target on four arms,partial,non_blocking_with_disclosure,Present as exact identity checks. Not a Guarded Commits artifact contract.
+policy_consistency,policy_version on version_bound_approval only,partial,non_blocking_with_disclosure,The other six primary arms do not pin a policy version.
+execution_path_consistency,none,no,deferred_beyond_current_study,The episode is one operation. A path witness is vacuous until the study adds a plan.
+commit_time_validation,manifest_commit_time_enforcement on evidence_bound_auth,partial,non_blocking_with_disclosure,Every arm receives the same commit-boundary snapshot. Only that arm's row requires the manifest recheck.
+temporal_evidence_availability,workflow visibility boundary shared by all arms,partial,non_blocking_with_disclosure,A ledger prefix is not source recording time and not workflow visibility time.
+faithful_guarded_commits_implementation,not a matrix column,no,blocking_for_a_superiority_or_parity_claim,The seven-arm comparison may proceed with this disclosure. It is not a result about Guarded Commits.
+fully_hardened_conventional_authorization,conditional_authorization,no,blocking_for_a_superiority_claim,That arm keeps its business rule and predicates. It has no reviewer check and no authenticator.

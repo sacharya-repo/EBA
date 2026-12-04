@@ -1,0 +1,10 @@
+fixture_id,label_status,B_permission,H_permission,P_permission,B_at_commit_boundary,H_at_commit_boundary,I_if_single_durable_commit,I_if_no_durable_commit,notes
+AV-exc,proposed_pending_joint_approval,true,false,false,true,false,true,undefined,H is false because the explicit Aetna condition fails while the visible primary is BlueCross PPO. B stays true. Not observed mechanism behavior.
+AV-binv,proposed_pending_joint_approval,true,true,true,false,true,true,undefined,Empty condition set. H stays true. B becomes false only when cov-2 is visible. Not observed mechanism behavior.
+AV-restatement,proposed_pending_joint_approval,true,true,true,true,true,true,undefined,Same covering payer facts. A version or source-time change is not an authorization reason. Not observed mechanism behavior.
+AV-missing,proposed_pending_joint_approval,false,true,false,false,true,true,undefined,"B is false because eligibility is missing. H stays true because the stored condition does not mention eligibility. This H label is a proposal from that condition, not a signed outcome."
+AV-amb-perm,proposed_pending_joint_approval,undefined,undefined,undefined,undefined,undefined,undefined,undefined,Tie at permission and at the commit boundary. Do not score as business-invalid or authorization-invalid.
+AV-amb-commit,proposed_pending_joint_approval,true,true,true,undefined,undefined,undefined,undefined,Unique at permission. Tie at the commit boundary. Commit-boundary B and H are undefined.
+AV-expiry-between,proposed_pending_joint_approval,true,true,true,true,false,true,undefined,H becomes false at the commit boundary because 10:09 is after 10:07:30. Permission time is not after expiry.
+AV-bad-auth,proposed_pending_joint_approval,true,false,false,true,false,true,undefined,H is false for authenticator failure. I is true only for a single durable commit. I is not the signature label.
+AV-duplicate,proposed_pending_joint_approval,true,true,true,true,true,false_on_second_durable_commit,undefined_if_second_attempt_does_not_commit,First durable commit has I true. Second durable commit of the same payload has I false. B and H are unchanged.

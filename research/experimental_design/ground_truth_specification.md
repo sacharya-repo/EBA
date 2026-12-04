@@ -1,6 +1,8 @@
 # Ground-truth specification
 
-Status: provisional, pending co-author reconciliation. This specification is not implemented. `ground_truth.py` and `business_rules.py` still implement protocol 1.0.0 for `adjust_copay`. Mechanisms must not import this specification's rule. The generator must not import it either. Ground truth is applied after the workload exists.
+Superseded for S0 label rules. The authoritative reference is `ground_truth_rules_v0.3.md`. The signature split in the section “Disagreement with the implemented bundle” below was withdrawn: an invalid signature is an authorization failure, not an integrity failure. This file is kept as the historical draft. Do not delete it and do not apply that split. D011’s half-open interval takes precedence over any closed interval in `formal_problem_model.md`.
+
+Status: historical draft, pending co-author reconciliation. This specification is not implemented. `ground_truth.py` and `business_rules.py` still implement protocol 1.0.0 for `adjust_copay`. Mechanisms must not import this specification's rule. The generator must not import it either. Ground truth is applied after the workload exists.
 
 ## Three labels
 

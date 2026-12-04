@@ -8,6 +8,12 @@ The validity split `P = B ∧ H` at permission time and `V = B ∧ H ∧ I` at c
 
 `ground_truth_specification.md` still says a bad signature leaves authorization applicable and fails integrity. That split was withdrawn. Implementers use `ground_truth_rules_v0.3.md` and protocol draft v0.7. The stale file should be marked before implementation. It is not a new validity rule.
 
+## Addendum, 3 December 2026
+
+Candidate gap v0.5 is the later statement. It keeps the seven arms, the matched ablation, and D001. It changes two boundaries that this note had left outside v0.7.
+
+Source recording time and workflow visibility time are now part of the specification. Hindsight-only invalidity is a separate result from invalid execution at commit. The primary factor is the visibility time of one fixed source revision, with the original approval, service date, and operation payload held constant. The D013 volatility grid does not specify that pair. Protocol draft v0.7 has not been edited to match. Amendment 3 below remains the v0.4 proposal; where it conflicts with v0.5, v0.5 governs.
+
 ## Minimum amendments, after the author accepts gap v0.4
 
 These are documentation and workload-label amendments. They are not a new protocol version and not a new arm.

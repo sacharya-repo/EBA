@@ -1,6 +1,6 @@
 # Candidate research gap v0.4
 
-Date: 2 December 2026. Status: candidate hypothesis. Not established. Not manuscript prose. Replaces the contribution wording of candidate gap v0.3 for design documents. It does not close P05, C01–C08, or the fourteen evidence corrections. v0.3 remains the prior note.
+Date: 2 December 2026. Status: prior candidate. The contribution wording for design documents is now `research_gap_v0.5.md`. Not established. Not manuscript prose. Replaces the contribution wording of candidate gap v0.3 for the 2 December note only. It does not close P05, C01–C08, or the fourteen evidence corrections. v0.3 remains the prior note.
 
 The workbook behind this revision is named and hashed in `novelty_assessment_v0.4.md`. Spreadsheet findings and the two arXiv checks are separated there.
 

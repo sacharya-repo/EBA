@@ -1,5 +1,7 @@
 # Formal problem model
 
+The closed interval later in this sketch is not the S0 query. D011’s half-open rule, `vt_from <= service date < vt_to`, takes precedence. See `formal_problem_model_amendment_v0.8.md`.
+
 Status: provisional, pending co-author reconciliation. This is a design sketch for S0. It does not modify protocol 1.0.0, and it is not a theorem.
 
 Symbols are study labels. They are not attributed to an unread source. `research/problem_identification/claim_evidence_matrix.csv` has no verified passage.

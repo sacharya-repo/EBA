@@ -101,3 +101,63 @@ D-P07-3. Ambiguity is classified separately at permission time and at commit tim
 D-P07-4. The deterministic functional readiness pilot and the statistical pilot stay separate. The statistical pilot configuration is 100 episodes per volatility level per seed, three seeds, and volatility 0.00, 0.10, and 0.30, on the seven primary mechanisms, with the matched ablation evaluated separately. The formal experimental workload remains unfrozen pending pilot review.
 
 D001 is unchanged. Protocol 1.0.0, the copay implementation, the frozen tests, and `results/raw/` are unchanged.
+
+## D014 — Candidate research gap v0.5
+
+Status: stated by the primary author on 3 December 2026. Not established. Not co-author approval. Not a protocol freeze. Not authorization to implement.
+
+The statement is `research/problem_identification/research_gap_v0.5.md`. The study investigates whether a recorded human approval of a synthetic primary-payer correction still applies when retroactively effective evidence changes the business basis of that operation. It does not claim the invention of evidence-bound approval, temporal authorization, or bitemporal data management. No superiority over established approaches is assumed. Originality remains subject to comparison with existing temporal authorization and transactional approval research.
+
+The statement distinguishes business-effective date, source recording time, workflow visibility time, approval time, permission time, and commit time. The primary experimental factor is when a fixed source revision becomes visible, with the original approval, service date, and operation payload held constant. Commit-time invalid execution and hindsight-only invalidity are separate results. The seven primary mechanisms and the matched manifest ablation remain the comparison.
+
+P05 stays unresolved. D001, protocol 1.0.0, the copay implementation, the frozen tests, and `results/raw/` are unchanged. Protocol draft v0.7 is not amended by this entry.
+
+## D015 — Provisional amendment v0.8
+
+Status: direction accepted by the primary author on 3 December 2026, subject to joint approval. Not a protocol freeze. Not authorization to implement. P05 is not closed.
+
+The v2 workbook, SHA-256 `436c22122d51aaa39fdee30b727b4193def2dd3b5cd7662d5ab471237b9990c9`, was reviewed. Gal and Atluri, CCS 2000, are recorded as abstract-level prior art for authorization predicates over valid time and transaction time. The proceedings text was not read. Amendment v0.8 defines workflow visibility so that source-side supersession does not hide a row before the successor is visible, adds the paired visibility fixtures, and separates detectable invalid execution from hindsight-invalid execution inside a declared horizon. The seven arms and `evidence_bound_no_manifest` stay. No faithful Guarded Commits implementation is claimed.
+
+Joint approval is still open for the observation-boundary rule, the horizon, the place of the D013 volatility grid, withholding a manuscript citation of Gal and Atluri until the proceedings text is read, and leaving Guarded Commits outside the seven arms. D001, protocol 1.0.0, the copay implementation, the frozen tests, and `results/raw/` are unchanged.
+
+## D016 — Central pair aligned to the co-author clock
+
+Status: proposed for joint approval. Not a reversal of D013 or D001.
+
+The co-author note in `research/coauthor_review/novelty_v2/healthcare_literature_review.md` asks for one revision recorded before commit, visible before commit in one episode and only afterward in the other. The fixture file now contains that pair: permission 10:06, commit boundary 10:09, visibility 10:07 and 10:11, horizon 10:15, on 11 October 2026, with service date 10 October 2026. The earlier four-episode schedule is withdrawn. Items J08-01 through J08-07 record the choices still awaiting joint approval. No code, manuscript, or protocol 1.0.0 file was changed.
+
+## D017 — Review reconciliation recorded, not approved
+
+Status: recorded on 3 December 2026. Not joint approval. Not a freeze. Not authorization to implement.
+
+Three returned files were read and not overwritten. The reviewed oracle sheet marks both central episodes Confirmed and states the conditional judgments in the reconciliation. Initials, review dates, the sign-off sheet, and the joint-disposition column are blank. The outcome review states that proposed outcome language was visible before the derivation, so the review is not blinded independent validation. C08-A through C08-D, the volatility definition, `q_early`, and seeds 42, 1729, and 20261204 are proposals. D001 and D011 are unchanged. P05 stays open.
+
+## D018 — Primary-author approval of the fourteen S0 v0.9 decisions
+
+Status: approved by the primary author, Shantanu Acharya, on 4 December 2026. Not co-author approval. Not joint approval. Not a protocol freeze. Not authorization to implement. The next identifier after D017.
+
+The approval source is the explicit primary-author decisions supplied through the approval worksheet. Additional conditions: none. No cryptographic signature, handwritten signature, or time of day is recorded. Diptiman Chakrabarti’s disposition is pending. The narrative record is `research/coauthor_review/v0.9/primary_author_approval_2026-12-04.md`. The workbook with blank co-author and joint cells is `research/coauthor_review/v0.9/S0_Joint_Author_Approval_v0.9.xlsx`.
+
+J08-01 through J08-07 are approved as the recommended choices in `decision_register_amendment_v0.8.md` and the 3 December decision request. J08-06 remains a bar on citing Gal and Atluri, CCS 2000, until the proceedings text is read. J08-07 remains a bar on a faithful Guarded Commits arm and on a parity or superiority claim. C08-A through C08-D are approved as the wording in `s0_preapproval_clarifications_v0.9.md`. Pilot-P, Pilot-Q, and Pilot-S are approved as the volatility definition, `q_early` = 0.50, and seeds 42, 1729, and 20261204 in `statistical_pilot_specification_v0.9.md`, with 100 episodes per level per seed, three seeds, 900 generated episodes, 6,300 primary-mechanism evaluations, 900 matched ablation evaluations, and 7,200 evaluations in total. The ablation stays outside the seven primary arms. The formal workload stays unfrozen.
+
+The approved pilot text draws source-recording time after approval and through the commit boundary, and it places early and late visibility in windows rather than at fixed clocks. Fixed source recording at 10:05, fixed early visibility at 10:07, fixed late visibility at 10:11, a successor frozen to central `cov-2`, and assignment of other mutation categories to the deterministic fixtures are not in that text. They are not approved. The legacy copay generator was not reused and was not modified.
+
+The additional-fixture input files were not edited. An author-only structural input audit is `research/coauthor_review/v0.9/author_only_fixture_input_audit.md`. It is not independent human verification. On the stated AV-exc inputs the explicit Aetna HDHP condition conflicts with the only stated visible primary, BlueCross PPO, at permission and at the commit boundary, and the row has no `cov-2`. The audit classifies that row as authorization-inapplicability on those inputs, not as a demonstrated loss of a previously satisfied condition. Business validity is not fully specified on that row. No temporal-loss fixture was added. AV-binv’s empty condition and central-pair cross-reference were left as written. The v0.8 reviewer workbook was not overwritten. Two input-line notes contain unquoted commas, so a strict parse drops the remainder of the line. The v0.9 reviewer copy joins that remainder back into the note. The source file was not edited. Expected labels are not in the reviewer package.
+
+D001 and D011 are unchanged. P05 stays open. Protocol 1.0.0, the copay implementation, the frozen tests, `results/raw/`, and the manuscript are unchanged. No S0 code was started and no pilot was run.
+
+## D019 — Supplemental primary-author approval of seven S0 decisions
+
+Status: approved by the primary author, Shantanu Acharya, on 4 December 2026. Not co-author approval. Not joint approval. Not a protocol freeze. Not authorization to implement. The next identifier after D018. D018 and its fourteen decisions stay as recorded.
+
+The approval source is the explicit supplemental primary-author decision worksheet. Additional conditions: none. No cryptographic signature, handwritten signature, or time of day is recorded. Diptiman Chakrabarti’s disposition is pending. The narrative record is `research/coauthor_review/v0.9.1/supplemental_primary_author_approval_2026-12-04.md`. The amendment is `research/coauthor_review/v0.9.1/s0_supplemental_preapproval_amendment_v0.9.1.md`. The workbook with blank co-author, joint, and sign-off cells is `research/coauthor_review/v0.9.1/S0_Joint_Author_Approval_v0.9.1.xlsx`. The combined primary-author register is the fourteen D018 decisions plus these seven, twenty-one in all. No co-author or joint approval is inferred.
+
+FC-01 completes AV-exc as an authorization-inapplicability fixture. The stored condition `eq coverage_order.primary_label "Aetna HDHP"` overrides the central BlueCross-primary condition and is unsatisfied from approval onward because the workflow-visible primary is BlueCross PPO. The row uses `cov-1` only. The condition language does not prohibit an authentic artifact whose stored condition is already false. No temporal-loss fixture was added. The completed inputs are `s0_additional_validation_inputs_v0.9.1.csv`. Author-only labels are in the matching expected file and are not a co-author judgment.
+
+GC-01 records the oracle reason `authorized_condition_unsatisfied` and the mechanism reason `evidence_condition_violation` as different codes. The distinction is a proposed reason-table amendment. `ground_truth_rules_v0.3.md` was not rewritten. D001 and D011 are unchanged. Malformed conditions, missing evidence, and ambiguous evidence are not reclassified as ordinary false-condition evaluations beyond the rules already stated in the amendment.
+
+PC-01 through PC-05 fix the initial statistical pilot: source recording at 2026-10-11T10:05:00Z, early visibility at 10:07, late visibility at 10:11, central `cov-2` as the only qualifying revision, and the other mutation categories kept in deterministic fixtures. The D018 levels, `q_early`, seeds, and counts are unchanged. The v0.9 stochastic recording and visibility windows are superseded for that initial pilot only. `statistical_pilot_specification_v0.9.md` was not edited. The formal workload stays unfrozen. The controlled pattern does not establish generalization to arbitrary temporal distributions. No generator was implemented.
+
+AV-binv was restated in columns without a change to its empty condition, its `cov-2` visibility at 10:07, or its payload. The central paired-fixture outcome labels were not edited. Six confidence-check rows remain incomplete for a full signed label set. Primary-author approval does not close the implementation gates. The independent-review package is `dist/S0_v0.9.1_Independent_Fixture_Review.zip` and is the package to send first. The joint-approval package waits. The v0.9 zip files were not rebuilt.
+
+P05 stays open. Protocol 1.0.0, the copay implementation, the frozen tests, `results/raw/`, and the manuscript are unchanged. No S0 code was started and no pilot was run. The Gal and Atluri citation restriction and the Guarded Commits comparison restriction remain.

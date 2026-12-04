@@ -1,6 +1,6 @@
 # S0 implementation plan
 
-Date: 1 December 2026. Status: readiness plan after primary-author decision D013. It does not authorize implementation, a protocol freeze, or a run. Protocol 1.0.0, copay code, historical results, and frozen tests stay in place. Co-author approval is still open.
+Date: 3 December 2026. Status: readiness plan after provisional acceptance of gap v0.5, pending joint approval of amendment v0.8. It does not authorize implementation, a protocol freeze, or a run. Protocol 1.0.0, copay code, historical results, and frozen tests stay in place. Co-author approval is still open.
 
 ## Two pilots
 
@@ -25,6 +25,16 @@ The statistical pilot is a different run: 100 episodes per volatility level per 
 Independent fixture review: `fixture_validation_checklist.md`.
 
 Implementation acceptance, the file list, and the future commands: `implementation_readiness_checklist.md`.
+
+## Paired visibility
+
+The central pair is `pv-central` in `paired_visibility_fixtures.csv`. Episode A is visible at 10:07 and episode B at 10:11. Permission is 10:06 and the commit boundary is 10:09 on 11 October 2026. Fields marked `synthetic_assumption_for_review` are identical across the pair and are not approved facts. Labels are design expectations, `pending_independent_review`, and were not produced by an arm or by `ground_truth.py`. The authoritative label rules are `ground_truth_rules_v0.3.md`.
+
+Every primary arm and `evidence_bound_no_manifest` are called at permission and at the commit boundary on that same visible state. The D013 statistical pilot is unchanged: 100 episodes per volatility level per seed, three seeds, volatility 0.00, 0.10, and 0.30, seven primary mechanisms, ablation reported separately. It is not frozen as the formal workload.
+
+## Guarded Commits
+
+No arm is a faithful Guarded Commits implementation. The amendment states the clauses that would be required and the evidence boundary they would have to share. A result from the seven arms is not a result about that system. `conditional_authorization` remains without a reviewer check and without an authenticator, so it is not a fully hardened conventional authorizer.
 
 ## Matched ablation
 

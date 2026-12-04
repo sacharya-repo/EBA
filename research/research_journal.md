@@ -41,3 +41,37 @@ The Downloads file `EBA_Coauthor_Validation v2.0.xlsx` was copied unchanged into
 ### 2026-12-01 — Primary author approved the four v0.7 decisions
 
 The primary author approved D-P07-1 through D-P07-4. The matched ablation measures manifest binding together with its commit-time enforcement. Shared transaction boundaries and reviewer-condition checks stay matched. The reapproval metric is a requirement rate, not a simulated review. Ambiguity is timed. The readiness pilot and the statistical pilot stay separate, and the formal workload stays unfrozen. Decision D013. That approval is not co-author approval, not a protocol freeze, and not permission to implement. The manuscript was not edited.
+
+### 2026-12-03 — Candidate gap v0.5 stated
+
+The primary author stated candidate gap v0.5. The study question is the continuing applicability of a recorded approval when retroactively effective evidence changes the business basis of a synthetic primary-payer correction. Source recording time and workflow visibility time are distinguished. The primary factor is visibility time of a fixed revision. Commit-time invalidity and hindsight-only invalidity are separate. Decision D014. The statement is not an established gap, not co-author approval, and not a protocol amendment. The manuscript was not edited.
+
+### 2026-12-03 — Amendment v0.8 recorded, not implemented
+
+The v2 novelty workbook and its healthcare sheet were reviewed. Gal and Atluri 2000 stay abstract-level prior art. P05 stays open. Amendment v0.8 specifies workflow visibility, four paired visibility episodes, and a hindsight rate bounded by an episode horizon. Decision D015. The direction is provisional and awaits joint approval. The manuscript was not edited. No code was changed.
+
+### 2026-12-03 — Central pair set to two episodes
+
+The co-author note signed Diptiman was read with the v2 workbook already in the repository. The central fixture is now episode A visible at 10:07 and episode B visible at 10:11, around a 10:09 commit boundary. Eight general novelty claims are withdrawn in the v0.5 assessment. P05 stays open. Decision D016. The manuscript was not edited.
+
+### 2026-12-03 — Returned review reconciled, not approved
+
+The reviewed workbook and the paired outcome note agree with the conditional central judgments. Their support comments and Confirmed status cells are not joint approval. Sign-off is blank. The outcome note says the review was not blinded. Clarifications v0.9, the statistical-pilot candidate, and an input-only additional fixture workbook are proposals. Decision D017. The manuscript was not edited. No code was run.
+
+### 2026-12-04 — Primary author approved the fourteen v0.9 decisions
+
+Shantanu Acharya approved J08-01 through J08-07, C08-A through C08-D, and the v0.9 pilot parameters Pilot-P, Pilot-Q, and Pilot-S. Additional conditions: none. Decision D018. Co-author approval and joint approval are still open. The protocol is not frozen and implementation is not authorized. The citation restriction and the Guarded Commits restriction stay in place. P05 stays open.
+
+The pilot specification’s drawn recording time and visibility windows were not replaced by fixed clocks at 10:05, 10:07, and 10:11. Those fixed times, a successor frozen to central `cov-2`, and a routing of other mutations to the deterministic fixtures remain unconfirmed.
+
+An author-only input audit of the additional fixtures was written and was not treated as human verification. AV-exc, as its input row is written, does not show a condition that was true at approval and later became false. The fixture files were not edited. A separate temporal-loss fixture was described for later author confirmation and was not created. Reviewer and joint-approval workbooks were prepared. The independent-review package is the one to send first. The manuscript was not edited. No code was run.
+
+### 2026-12-04 — Seven supplemental primary-author decisions recorded
+
+Shantanu Acharya approved FC-01, GC-01, and PC-01 through PC-05. Additional conditions: none. Decision D019. The fourteen D018 approvals stand. The combined primary-author register is twenty-one decisions. Co-author approval and joint approval are still open. The protocol is not frozen and implementation is not authorized.
+
+AV-exc is now a completed authorization-inapplicability input. The stored Aetna condition is unsatisfied from approval onward on BlueCross-visible `cov-1`. No `cov-2` was added, and no temporal-loss fixture was created. AV-binv was checked and its empty-condition contrast was left in place. The oracle reason `authorized_condition_unsatisfied` and the mechanism reason `evidence_condition_violation` stay separate. The v0.3 reason table was not rewritten.
+
+The initial statistical pilot now uses fixed clocks at 10:05, 10:07, and 10:11, central `cov-2` as its only qualifying revision, and deterministic fixtures for the other mutation categories. The D018 counts are unchanged. The formal workload stays unfrozen. No generator was written and no pilot was run.
+
+Versioned reviewer and joint-approval workbooks were prepared. The v0.9.1 independent-review package is the one to send first. The joint-approval package waits because its readiness text names the separation role of the two blocking fixtures. The v0.9 packages were not overwritten. The manuscript was not edited. P05 stays open. The citation restriction and the Guarded Commits restriction stay in place.
